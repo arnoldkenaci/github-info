@@ -230,6 +230,11 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     Run 23: 31 / 22 / 93. No new failure for the eighth run (2 failure-worded searches: a Bulgarian 'фалит' query found only a 2020
     COVID article with three struggling-but-open small firms, S-143-S-145, logged as mixed; the Greek query was refused because
     kathimerini.gr is blocked). Mixed stories are now 64% of the file. Known limit; rule 57 keeps the cap.
+    Run 24: 33 / 22 / 95. No new failure for the ninth run (3 failure-worded searches: Mediapool small-owner closures returned only the
+    logged 2020 COVID piece; a dnevnik/bnr 'затвориха магазин' query gave mall and Temu news with no named owner; a StartupCafe
+    'pensiune a închis' query gave tax guides). The nearest case is S-150 (Kukës returnee farmer who regrets returning and thinks of
+    leaving; mixed). Radio Evropa e Lirë's Albanian human-interest profiles (returnees who invested and were disappointed) are the
+    one new seam that surfaced a near-failure; rule 58 gives it 1 failure search next run.
 21. **Local towel maker as a fallback supplier** (new, run 7): Florjan-V (Viktor Marku) held about a quarter of
     Albania's towel market in 2006 (S-049, USAID). Does it or another Albanian/Kosovar towel maker still produce, at
     what price and minimum? A local maker could cover emergencies (L-003) and avoid the EUR.1 question for towels
@@ -322,7 +327,9 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     COD fee before sending any refill by courier (user's call, rule 20; no searches).
 38. **Is Shëngjin (Lezha) a third call list?** (new, run 15; S-102): many Kosovars own holiday flats there and let them in
     summer, but the season was about 60 days in 2019. Check AirDNA/Airbtics unit counts for Shëngjin and whether owners use
-    managers (one search per run at most), after Tirana/Durrës are tested.
+    managers (one search per run at most), after Tirana/Durrës are tested. Run 24: a second cluster nearby: Fishtë (Lezhë) agrotourism
+    around Mrizi i Zanave; a returnee's new guesthouse there was booked to the end of October within five months of opening (S-147, 2024).
+    Count Fishtë guesthouses with the Shëngjin call list.
 39. **What minimum stay do Tirana and Durrës managers set, and how many turnovers a month does a flat have?** (new, run 16;
     S-104): a Tirana manager takes 30-euro bookings only for three nights or more to keep costs down. Turnovers drive linen
     wear and refill orders (L-005), so ask each manager on the call list for their minimum stay and monthly turnovers per
@@ -375,9 +382,23 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     Rugova guesthouses (user's call) where they buy towels and sheets, when they restock (before the ski season or before summer), and
     whether they would pay an Albanian supplier in euros at delivery; check Albania-to-Kosovo shipping and paperwork first. At most 1
     search per run (indeksonline/telegrafi 'Rugovë bujtina').
+    Run 24: 2 searches gave no new Rugova owner (the indeksonline piece is S-142's); an RTK item says Bogë and Rugova were three weeks
+    without power and a Bogë hotel owner says it recurs every year (as reported in search results; rtklive.com shows a Cloudflare
+    challenge to curl). Brezovica's snowless 2022-23 winter (S-149) shows ski-village demand fails in warm years. Leave Rugova to the
+    user's calls; no more Kosovo mountain searches unless a new outlet appears.
 51. **Are laundry and housekeeping costs rising fast enough to push owners to buy more linen sets?** (new, run 23): a 24chasa
     piece (paywalled) says a Plovdiv owner's sheet-and-towel laundry cost doubled in six months and a Chernomorets family hotel's
     maid wage rose from 900 to 1,500 leva (as reported in search results; not logged). If Tirana laundries are raising prices too,
     managers may keep more sets per flat and wash in batches (our inference, links L-005 and L-048). Ask Tirana managers and one
     laundry (user's call) what washing a set cost in 2025 and 2026. A capital.bg feature on a Bulgarian textile family's boutique
     hotel (Petkovi, 'Aglika', Nov 2026) is Cloudflare-blocked; leave it unless it appears on a readable domain.
+52. **Will the draft tourism law make every Albanian short-term unit register on e-Albania, and when?** (new, run 24): Top Channel
+    (31 Oct 2026) reports a draft law in public consultation requiring each short-term unit (flat, villa, room) to register on
+    e-Albania before letting and show a unique code in every listing, with fines. If it passes, (a) the register could become a call
+    list or at least a count of units per town, (b) informal single-flat hosts face more formality, which may push more flats to
+    managers (L-035), and (c) registered hosts may want invoices (L-040). Check the law's status (parliament, Official Gazette) once a
+    quarter; ask the user's accountant whether hosts registered this way must keep purchase invoices (our inference).
+53. **How common are key lockboxes already, and who sells them in Tirana?** (new, run 24): Top Channel (29 July 2026) uses lockboxes
+    at building entrances as a sign of daily rentals (10 of 28 flats in one central entrance). Lockboxes in the kit may already be a
+    commodity; check local prices (Merrjep, hardware shops, Temu) before pricing the lockbox inside the set; Chinese lockboxes pay 15%
+    duty (albania-market-context).

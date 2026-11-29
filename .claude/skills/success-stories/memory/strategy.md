@@ -1,6 +1,10 @@
 # Search strategy (self-updated each run)
 
 Yield = new relevant stories ÷ times used. Drop at 0 after 2 uses.
+Run 25 shortlist (best yield first): Radio Evropa e Lirë (evropaelire.org) Albanian human-interest profiles of returnees who opened
+guesthouses or small businesses (run 24: S-147, S-148, S-150 from 4 searches; pages read with curl | grep '<p>'), Telegrafi reposts of REL
+Kosovo reports (run 24: S-149). Run 24: Bulgarian (3), Montenegro (rtcg), StartupCafe, Rugova (2nd), Albanian TV laundry and open-web
+Denizli queries gave 0; old-news.bnr.bg fails TLS verification; rtklive.com is Cloudflare-blocked.
 Run 24 shortlist (best yield first): Mediapool.bg (Bulgaria) reportage that quotes named small owners (run 23: one failure-worded
 query gave S-143-S-145 from a 2020 COVID piece; loads with curl), rtcg.me (run 23: S-141, Budva renters' association), indeksonline.net
 (RTK reposts on Kosovo mountain tourism, loads with curl; run 23: S-142). Run 23: Bansko/Sunny Beach (novinite), Brezovica (BIRN),
@@ -441,12 +445,27 @@ interviews. Open-web Bulgarian, Romanian and Kosovo-towel-maker queries gave 0 i
 | rtcg/rtnk/standard.co.me Budva privatni smještaj izdavalac kaže popunjenost 2026 | 1 | 0 | 0 | run 23: S-141's article again and TO Budva data (~120,000 beds; private ~60% vs hotels ~90%). DROP |
 | telegrafi/evropaelire/rtklive/indeksonline Rugova bujtinat pa vizitorë Ylber Rudi | 1 | 1 | 1.0 | run 23: no Ylber Rudi, but indeksonline (RTK repost, loads with curl) → S-142 (Agron Rudi, Bogë) |
 | capital/dnevnik/mediapool/economic/24chasa/bnr къща за гости собственик сезон разходи спално бельо | 1 | 0 | 0 | run 23: 24chasa owner quotes paywalled, capital.bg Cloudflare; summary facts into gap 51 |
-| **New for run 24** | | | | |
-| mediapool.bg/dnevnik.bg хотелиер OR "къща за гости" собственик казва пране OR камериерки OR спално бельо 2025 OR 2026 | 0 | 0 | – | rule 57(b): Bulgarian hotel/guesthouse owners on linen, laundry and staff, readable domains only |
-| mediapool.bg малък бизнес собственик затвори OR фалира внос стока (2021-2026) | 0 | 0 | – | rule 57(c): the one failure search, on the domain that gave S-143-S-145 |
-| indeksonline.net/telegrafi.com Rugovë OR Brod OR Dragash bujtina pronari sezoni | 0 | 0 | – | rule 57(d): Kosovo mountain guesthouses, gap 50 |
-| rtcg.me Ulcinj OR Herceg Novi izdavaoci privatnog smještaja udruženje kaže 2025 | 0 | 0 | – | rule 57(e): one Montenegro association search |
-| startupcafe.ro afacere apartamente regim hotelier OR pensiune proprietar costuri lenjerie curățenie (not 'Business CheckIn') | 0 | 0 | – | rule 57(a): StartupCafe news, not the sponsored series |
+| **Run 24 (2026-11-29)** (first five rows were queued in run 23) | | | | |
+| mediapool/dnevnik/bnr хотелиер собственик пране спално бельо разходи сезон персонал | 1 | 0 | 0 | run 24: a hotel-survey cost split (staff 60%, utilities 20%) and an old Sunny Beach laundry-delivery piece; no owner. DROP (second Bulgarian linen-cost search with 0) |
+| mediapool.bg малък бизнес собственик затвори фалира магазин внос история | 1 | 0 | 0 | run 24 failure search: only the logged 2020 COVID piece (S-143-S-145) and big-firm bankruptcies. DROP |
+| indeksonline/telegrafi bujtina Rugovë Brezovicë pronari turistët dimër investim | 1 | 1 | 1.0 | run 24: no guesthouse owner, but Telegrafi's repost of a REL Jan 2023 report → S-149 (Brezovica snowmobile renter, snowless winter) |
+| rtcg.me Udruženje izdavalaca privatnog smještaja Ulcinj OR Herceg Novi OR Kotor predsjednik sezona 2026 | 1 | 0 | 0 | run 24: old association pieces only (Branka Džoganović). DROP; Montenegro is exhausted on rtcg |
+| startupcafe.ro proprietar pensiune a închis afacerea cheltuieli lenjerie personal turiști | 1 | 0 | 0 | run 24 failure search: tax guides only. DROP; StartupCafe news has no owner closures |
+| bnr/dnevnik/mediapool къща за гости собственик разказва нощувки туристи зима Родопи инвестиция | 1 | 0 | 0 | run 24: old BNR pieces; old-news.bnr.bg fails TLS verification with curl (never bypass). DROP |
+| dnevnik/bnr "затвориха" магазин собственичка онлайн търговия разказва загуби наем | 1 | 0 | 0 | run 24 failure search: mall-tenant, Lidl and Temu news; the BNR Temu piece is audio only. DROP |
+| telegrafi/indeksonline/kallxo/rtklive Rugovë Bogë bujtina pronari thotë sezoni turistët dhomat plot fundjavë | 1 | 0 | 0 | run 24: S-142's article again; RTK power-cut lead (rtklive.com is Cloudflare-blocked) into gap 50. DROP |
+| euronews.al/a2news/top-channel/abcnews/panorama lavanderi Tiranë apartamente Airbnb çarçafë pronari biznes | 1 | 0 | 0 | run 24: no laundry; Top Channel data (lockboxes, July 2026 occupancy; draft e-Albania registration law) into gaps 52-53 and the plan. Top Channel pages read with grep '<p>' |
+| evropaelire.org bujtina pronarja tregon turistët e huaj investimi dhomat Kosovë fshat | 1 | 1 | 1.0 | run 24: → S-147 (Bujtina Vitoria, Fishtë, Lezhë, 2024); new source |
+| open web: Denizli towels wholesale small business owner started importing bought first order story | 1 | 0 | 0 | run 24: Faire/fibre2fashion listings; the one founder page (loomednola.bigcartel.com/our-story) returns 404, not logged. DROP |
+| evropaelire.org u kthye nga emigracioni hapi bujtinë agroturizëm turistët rezervime Booking Shqipëri | 1 | 2 | 2.0 | run 24: → S-148 (Neomalsore, Shala), S-150 (Kukës returnee farmer, near-failure); best query of the run |
+| evropaelire.org mbylli biznesin shiste online Instagram humbje tregon Shqipëri Kosovë | 1 | 0 | 0 | run 24 (failure-worded, counted with the 3 above as exploration): Kosovo scam and closure-statistics pieces; no named seller |
+| evropaelire.org pronari i dyqanit tregon shitjet ranë qiraja Temu mallra nga Turqia biznes i vogël | 1 | 0 | 0 | run 24: S-150's article again and a 2019 Kosovo statistics piece (one thin shop quote, not logged) |
+| **New for run 25** | | | | |
+| evropaelire.org bujtinë OR agroturizëm pronari u kthye Shkodër OR Pukë OR Dibër OR Përmet OR Kelmend | 0 | 0 | – | rule 58(a): REL Albanian returnee-host profiles in new areas |
+| evropaelire.org u kthye investoi biznes zhgënjim mbylli OR hoqi dorë Shqipëri | 0 | 0 | – | rule 58(b): the one failure search, on the returnee-disappointment seam that gave S-150 |
+| evropaelire.org Fishtë OR Zadrimë OR Lezhë agroturizëm bujtina turistët | 0 | 0 | – | rule 58(a): snowball on S-147's cluster (gap 38) |
+| evropaelire.org dyqan OR biznes i vogël pronari Prishtinë OR Prizren online shitje konkurrenca | 0 | 0 | – | rule 58(c): Kosovo small sellers through REL's Kosovo desk |
+| top-channel.tv qira ditore pronari apartament menaxher Tiranë OR Durrës tregon 2026 | 0 | 0 | – | rule 58(d): Top Channel reads with grep '<p>'; buyer evidence under the rule-52(c) cap |
 | **(Run-9 queue, results above)** | | | | |
 | monitor.al (allowed_domains) qira ditore pronarja tregon hoqi dorë apartament Durrës OR Vlorë OR Sarandë | 1 | 0 | 0 | run 9: only the run-8 articles (Entela = S-057, Suela = S-058) and price/occupancy pieces |
 | monitor.al (allowed_domains) Arrijnë 50 milionë euro fitimet qira ditore 2026 / "Konkurrenca me hotelet dhe informaliteti" | 1 | 0 | 0 | run 9: data only (27.7k listings H1 2026, +4.2% vs 2025 average, +1.1k units; hotels hold 22% of ~285k beds); no named managers (gap 23) |
@@ -481,11 +500,13 @@ interviews. Open-web Bulgarian, Romanian and Kosovo-towel-maker queries gave 0 i
 | Monitor.al short-term-rental market features (named hosts, managers, fit-out firms) | 3 | 2.0 | run 17: 0 (English-title query returned logged articles and a 2024 data piece); run 16: S-104, S-105 (June 2025 feature, found via its English index title; rule 37 was too strict); run 8: S-057, S-058 (Feb 2025), S-059, S-060 (May 2022); buyer evidence (rule 7, rule 31) |
 | Forbes Srbija "mali biznis" section (forbes.n1info.rs; readable by curl) | 9 | 0.33 | run 16: 0 (S-065/S-066 again; forbes.n1info.ba chain news); run 12: 0 (S-065 again); run 11: 0 from 3 searches (only S-065 again); exhausted, rule 43; run 10: S-068 (DaLux) from the 2024 "Opekao sam se" piece; S-065/S-066 again; run 9: S-065 (Ana Nešić), S-066 (Zanateria); rules 36, 39 |
 | biznis.rs small-retailer profiles (outside the "99" series) | 3 | 0.67 | run 12: 0 (paint maker, minimarket chain, sewing-machine importer: relevance 2); run 9: S-067 (Family, Kraljevo); run 10: S-069 (Miranita, Ljig) |
+| Radio Evropa e Lirë, Albanian service (evropaelire.org; Tirana and Prishtina desks; readable with curl, take the '<p>' lines) | 4 | 0.75 | run 24 (new): S-147, S-148, S-150 from 4 searches; human-interest profiles of returnees name the person, place and date; 2 searches on shops/Temu and online closures gave 0 |
+| Top Channel (top-channel.tv; readable with curl, '<p>' lines) | 1 | 0 | run 24: market data only (lockboxes, July 2026 occupancy, draft registration law) |
 | Bosnian news (Bljesak.info, Klix.ba, N1 BiH; readable by curl; Bljesak 'Promotivni tekst' pages are advertorials) | 4 | 0.5 | run 22: 0 (Hit Booker again); run 21: 0 from 2 (Hit Booker promo = S-128's business; S-133's article again); run 20: S-128 (Mostar villa agency, 2026), S-133 (Sarajevo host, 2018); new country source |
-| Romanian business news (StartupCafe.ro; readable by curl; 'Business CheckIn' is a Banca Transilvania-sponsored series, rule 57) | 6 | 0.5 | run 23: S-146 (Filip Decor, rel 3) from 2 series searches; run 22: S-139 (Social Spot, 2026 'Business CheckIn' interview) from 2 searches, plus 1 failure-list search (zf/wall-street/hotnews) with 0; run 21: S-138 (Promar Textil, 2016, relevance 2) |
-| Montenegrin news (CdM and bankar.me: Cloudflare-blocked; rtcg.me readable by curl, Latin text inside the Cyrillic URL; rtnk.me and standard.co.me give tourism-board data) | 4 | 0.5 | run 23: S-141 (TVCG Aug 2025, renters' association) from 2 searches; run 22: S-140 (RTCG July 2022, Budva owner) from 1 search; run 21: CdM summaries only (rule 2) |
-| Bulgarian news (mediapool.bg readable by curl; capital.bg Cloudflare-blocked; 24chasa.bg paywalled; novinite.com English gives prices, not owners) | 3 | 1.0 | run 23: S-143-S-145 from one Mediapool 2020 COVID piece (1 search); novinite Bansko/Sunny Beach and the guesthouse-cost search gave 0 |
-| Kosovo news reposts (indeksonline.net readable by curl, carries RTK reports; koha.net Cloudflare-blocked) | 2 | 0.5 | run 23: S-142 (Agron Rudi, Bogë) from 1 search; the Koha Rugova piece is a lead only (gap 50) |
+| Romanian business news (StartupCafe.ro; readable by curl; 'Business CheckIn' is a Banca Transilvania-sponsored series, rule 57) | 7 | 0.43 | run 24: 0 (closure query gave tax guides); stop StartupCafe (rule 58); | run 23: S-146 (Filip Decor, rel 3) from 2 series searches; run 22: S-139 (Social Spot, 2026 'Business CheckIn' interview) from 2 searches, plus 1 failure-list search (zf/wall-street/hotnews) with 0; run 21: S-138 (Promar Textil, 2016, relevance 2) |
+| Montenegrin news (CdM and bankar.me: Cloudflare-blocked; rtcg.me readable by curl, Latin text inside the Cyrillic URL; rtnk.me and standard.co.me give tourism-board data) | 5 | 0.4 | run 24: 0 (old association pieces); exhausted; | run 23: S-141 (TVCG Aug 2025, renters' association) from 2 searches; run 22: S-140 (RTCG July 2022, Budva owner) from 1 search; run 21: CdM summaries only (rule 2) |
+| Bulgarian news (mediapool.bg readable by curl; capital.bg Cloudflare-blocked; 24chasa.bg paywalled; old-news.bnr.bg fails TLS; novinite.com English gives prices, not owners) | 7 | 0.43 | run 24: 0 from 4 (linen costs, closures, Rhodope guesthouses, shop closures); stop Bulgaria (rule 58); | run 23: S-143-S-145 from one Mediapool 2020 COVID piece (1 search); novinite Bansko/Sunny Beach and the guesthouse-cost search gave 0 |
+| Kosovo news reposts (indeksonline.net readable by curl, carries RTK reports; telegrafi.com readable after stripping script/style, carries REL reports; koha.net and rtklive.com Cloudflare-blocked) | 4 | 0.5 | run 24: S-149 (Telegrafi repost of REL, Brezovica) from 2 searches; | run 23: S-142 (Agron Rudi, Bogë) from 1 search; the Koha Rugova piece is a lead only (gap 50) |
 | Greek news (ekathimerini.com, kathimerini.gr: refused in allowed_domains; keeptalkinggreece, greekreporter, tovima: rates and regulation only) | 3 | 0 | run 23: 2 refused, 1 with no owner; skip Greece (rule 57(f)) |
 | Macedonian news (sdk.mk, plusinfo.mk; readable) | 1 | 0 | run 22: occupancy and COVID-season pieces; no owner stories |
 | Pet trade press (Pet Age) | 1 | 0 | distributor news, no small dealer |
@@ -760,3 +781,14 @@ interviews. Open-web Bulgarian, Romanian and Kosovo-towel-maker queries gave 0 i
     slobodnadalmacija.hr, blic.rs, vijesti.me or poslovni.hr in allowed_domains; Greek news in English (keeptalkinggreece, greekreporter,
     tovima) gives rates and regulation, not owners: skip Greece unless a gap needs it; (g) a 2020 COVID article is one source however many
     owners it quotes: count it once when judging confidence (rule 22). (run 23)
+58. **Radio Evropa e Lirë's Albanian human-interest profiles are a new seam; the Bulgarian, Montenegrin and Romanian seams are spent**
+    (run 24: 4 evropaelire.org searches gave S-147, S-148, S-150 and a Telegrafi repost of a REL report gave S-149, while 4 Bulgarian,
+    1 rtcg, 1 StartupCafe, 2 Rugova and the Albanian-TV laundry searches gave 0; 4 stories, 3 at relevance 4-5; 0 failures for the
+    ninth run, but S-150 is a near-failure from REL's 'returnee disappointed' angle). Run 25: (a) up to 4 evropaelire.org searches on
+    returnee hosts and small businesses in areas not yet in `stories.jsonl` (Shkodër, Pukë, Dibër, Përmet, Kelmend, Zadrima), read with
+    curl | grep '<p>'; respect the buyer-evidence cap (rule 52(c)) and spend the rest on sellers; (b) 1 failure search on REL's
+    returnee-disappointment angle and 1 on REL's Kosovo desk (small shops vs online/Temu), then stop failures (rule 56(e)); (c) no more
+    Bulgarian, Montenegrin (rtcg) or StartupCafe searches unless a gap names them; (d) up to 2 Top Channel searches for Tirana/Durrës
+    hosts and managers (data go to gaps, rule 56(f)); (e) never fetch old-news.bnr.bg (TLS fails; never bypass) or rtklive.com
+    (Cloudflare); strip script/style before reading telegrafi.com; (f) if a founder page returns 404, do not log it, even when a search
+    summary describes it (rule 2). (run 24)
