@@ -227,6 +227,9 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     Run 22: 30 / 22 / 88. No new failure for the seventh run (0 from 3 failure-worded searches: a Romanian 'firme închise' list query
     returned Mega Image and Domo chain news; a Serbian importer-closure query returned Turkish factory exits; the gap-1 query returned
     logged Monitor features). Known limit; rule 56 caps failure searches at 2 and moves them to the user's accountant and couriers.
+    Run 23: 31 / 22 / 93. No new failure for the eighth run (2 failure-worded searches: a Bulgarian 'фалит' query found only a 2020
+    COVID article with three struggling-but-open small firms, S-143-S-145, logged as mixed; the Greek query was refused because
+    kathimerini.gr is blocked). Mixed stories are now 64% of the file. Known limit; rule 57 keeps the cap.
 21. **Local towel maker as a fallback supplier** (new, run 7): Florjan-V (Viktor Marku) held about a quarter of
     Albania's towel market in 2006 (S-049, USAID). Does it or another Albanian/Kosovar towel maker still produce, at
     what price and minimum? A local maker could cover emergencies (L-003) and avoid the EUR.1 question for towels
@@ -365,3 +368,16 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     manager wins multi-unit owners in pitches against up to seven rivals and runs its own cleaning teams. Ask PikHost and 2-3 smaller
     Tirana managers (user's call) how many units they added in 2026, what owners ask for, and whether a standard hotel set per flat
     would help them sign owners; it decides whether the kit is sold as a manager's sales tool. At most 1 search per run.
+50. **Do Kosovo's Rugova guesthouses buy linen in Albania, and are they growing or closing?** (new, run 23; from S-142): Bogë
+    guesthouses fill every winter weekend (about 3,000 beds in 13 villages, RTK, Feb 2026), but a Koha TV report titled 'Rugova without
+    visitors, the hostels are about to close' quotes Ylber Rudi (Rudi complex) on fewer visitors after visa liberalisation, Saudi
+    guests and a broken Pejë-Kuqishtë road (as reported in search results; koha.net is Cloudflare-blocked, so not logged). Ask 2-3
+    Rugova guesthouses (user's call) where they buy towels and sheets, when they restock (before the ski season or before summer), and
+    whether they would pay an Albanian supplier in euros at delivery; check Albania-to-Kosovo shipping and paperwork first. At most 1
+    search per run (indeksonline/telegrafi 'Rugovë bujtina').
+51. **Are laundry and housekeeping costs rising fast enough to push owners to buy more linen sets?** (new, run 23): a 24chasa
+    piece (paywalled) says a Plovdiv owner's sheet-and-towel laundry cost doubled in six months and a Chernomorets family hotel's
+    maid wage rose from 900 to 1,500 leva (as reported in search results; not logged). If Tirana laundries are raising prices too,
+    managers may keep more sets per flat and wash in batches (our inference, links L-005 and L-048). Ask Tirana managers and one
+    laundry (user's call) what washing a set cost in 2025 and 2026. A capital.bg feature on a Bulgarian textile family's boutique
+    hotel (Petkovi, 'Aglika', Nov 2026) is Cloudflare-blocked; leave it unless it appears on a readable domain.
