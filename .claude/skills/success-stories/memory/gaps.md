@@ -11,6 +11,10 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
   its women emigrated (S-135); two Tirana cleaning firms are short of staff, one with margins of at most 10% (S-136, S-137); a third
   says most daily-rental owners will not pay 1,000 lek an hour and clean themselves (S-134, new L-049). Still worth asking 2-3 Tirana
   cleaning firms whether they would refer or resell kits (user's call; L-026).
+- ~~Gap 48: Montenegro (Budva, Ulcinj) as a comparison market~~: closed in run 22 as a search line. rtcg.me loads with curl (bankar.me
+  is Cloudflare-blocked) and gave one 2022 Budva owner of 18 apartments with only 5 let in mid-July after a 30% price rise (S-140,
+  L-013, L-018); no linen or cleaning-cost detail. Montenegro adds shock evidence, not host-supply facts: no more searches planned
+  unless a new gap needs a third coastal market.
 
 ## Open
 1. **Failures in Albania/Kosovo/Balkans** (top priority; rules 11, 13). First Balkan failure found in run 3: S-024
@@ -220,6 +224,9 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     Run 21: 29 / 22 / 87. No new failure for the sixth run (0 from 2 harvest searches: Side Hustle School Failure Friday and Failory
     lists returned only logged episodes and interviews). All four new Albanian stories are struggling-but-open service firms
     (mixed). Known limit recorded, as rule 54 asks; no extra failure searches added.
+    Run 22: 30 / 22 / 88. No new failure for the seventh run (0 from 3 failure-worded searches: a Romanian 'firme închise' list query
+    returned Mega Image and Domo chain news; a Serbian importer-closure query returned Turkish factory exits; the gap-1 query returned
+    logged Monitor features). Known limit; rule 56 caps failure searches at 2 and moves them to the user's accountant and couriers.
 21. **Local towel maker as a fallback supplier** (new, run 7): Florjan-V (Viktor Marku) held about a quarter of
     Albania's towel market in 2006 (S-049, USAID). Does it or another Albanian/Kosovar towel maker still produce, at
     what price and minimum? A local maker could cover emergencies (L-003) and avoid the EUR.1 question for towels
@@ -245,6 +252,11 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
    revenue fell for the first time (March 2025: 37.2%, 17.59 euros); PikHost says many properties earned less than the year
    before and the better-furnished ones held up (S-105); a Tirana manager of several flats needs 40 euros a night below 5
    flats but gets about 30 (S-104). Supports L-035; still no operator-share figure.
+   Run 22: Monitor (July 2026, AirDNA): June 2026 had 31,655 available properties (+9.26% on June 2025), 284,329 booked nights
+   (+22.6%), occupancy 58.89% (from 55.47%) and an average daily rate of 65.85 euros; the 12 months to June averaged 28,074 listings
+   (+15.34%), the fastest supply growth among Albania, Montenegro, Romania, Serbia, Slovenia and Bulgaria. Supply growth has not
+   stalled (the H1 +4.2% figure compared with the 2025 average), and demand grew faster in summer 2026. A Romanian manager grew to
+   150+ units in five years (S-139), a parallel for operator growth. Still no Albanian operator-share figure: ask AVRA/PikHost.
 24. **Do Tirana furnishers and interior architects supply linen at fit-out?** (new, run 8; L-036 low): GBarchs
     Architects (Gladiola Balliu) fits out flats for daily rental (S-060). Ask 2-3 such firms whether they buy linen for
     clients and would add or refer a ready kit (user's call, rule 20; one search per run at most).
@@ -347,6 +359,9 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     L-049 low, S-134 only): a Tirana cleaning firm says most daily-rental owners will not pay 1,000 lek an hour and clean the flat
     themselves. Ask 5 single-flat owners (user's call) who cleans, how many sets they keep, and what they paid for linen last year;
     it sets the price of the small kit. At most 1 search per run (Monitor/Citizens "pronarët e apartamenteve pastrojnë vetë").
-48. **Montenegro (Budva, Ulcinj) as a comparison market** (new, run 21): CdM pieces on private-accommodation owners (a Budva owner
-    on costly cleaning and laundry in 2020; hoteliers on blocked Asian seasonal workers) are Cloudflare-blocked, so nothing was
-    logged (rule 2). Try rtcg.me or bankar.me once; if they also give only summaries, drop Montenegro.
+    Run 22: the one search returned only S-134's and S-057's articles (Monitor puts owners' cleaning, energy, wear and replacement
+    costs at 100-200 euros a month); not indexed beyond that, so this gap is now a question for the user's calls only (rule 20).
+49. **How do Tirana/Durrës managers win flat owners, and does the kit help them pitch?** (new, run 22; from S-139): a Romanian
+    manager wins multi-unit owners in pitches against up to seven rivals and runs its own cleaning teams. Ask PikHost and 2-3 smaller
+    Tirana managers (user's call) how many units they added in 2026, what owners ask for, and whether a standard hotel set per flat
+    would help them sign owners; it decides whether the kit is sold as a manager's sales tool. At most 1 search per run.
