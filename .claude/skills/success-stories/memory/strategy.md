@@ -1,6 +1,10 @@
 # Search strategy (self-updated each run)
 
 Yield = new relevant stories ÷ times used. Drop at 0 after 2 uses.
+Run 22 shortlist (best yield first): Monitor.al service-trade features with named heads of Tirana firms (run 21: two cleaning-trade
+pieces from Dec 2024 and Mar 2026 gave S-134-S-137 from 2 searches, one a snowball on an interviewee's name; rule 55), StartupCafe.ro
+Romanian business news (run 21: S-138, relevance 2; new source). Run 21: Bosnian (2), Croatian cleaning-firm, courier, gap-1,
+Instagram COD, Theth linen, Side Hustle School and Failory searches gave 0; CdM (Montenegro) is Cloudflare-blocked.
 Run 21 shortlist (best yield first): Bosnian news on short-term rentals in Mostar/Sarajevo (run 20: one bljesak/klix/n1info.ba
 query gave S-128, a Mostar agency managing ~50 pool villas, and S-133, a Sarajevo host; new country source, rule 54), Croatian
 regional news on cleaning firms serving apartment owners (run 20: Glas Istre 2023 and 2024 pieces gave S-129-S-131 from 2
@@ -382,11 +386,26 @@ interviews. Open-web Bulgarian, Romanian and Kosovo-towel-maker queries gave 0 i
 | monitor/euronews/reporter/citizens/top-channel/shqiptarja tekstile për hotelet prodhues shqiptar peshqirë çarçafë furnizon hotelet | 1 | 0 | 0 | DROP: S-046's article again, fish and dairy pieces |
 | monitor.al Flet administratori kompania furnizon hotelet dhe apartamentet me qira ditore pajisje tekstile | 1 | 0 | 0 | DROP: S-046 and sanitary-ware features again (S-074, S-075); Monitor supplier interviews exhausted for this trade |
 | **New for run 21** | | | | |
-| bljesak.info/klix.ba/n1info.ba agencija za upravljanje apartmanima vlasnik Mostar OR Sarajevo OR Neum posteljina čišćenje sezona | 0 | 0 | – | rule 54(b): snowball S-128, Bosnian managers |
-| bljesak.info/klix.ba/n1info.ba zatvorio apartmane OR prodao apartman iznajmljivač ne isplati se Mostar Sarajevo | 0 | 0 | – | rule 54(b): Bosnian host exits (L-035 parallel) |
-| glasistre.hr/novilist.hr/zadarskilist.novilist.hr servis čišćenje apartmana vlasnica otvorila firmu posteljina pranje radnici | 0 | 0 | – | rule 54(c): one more cleaning/laundry-firm search (L-048) |
-| monitor/reporter/citizens/euronews kompani pastrimi apartamente Tiranë Durrës mungesë punonjësish pronari | 0 | 0 | – | gap 45: Albanian cleaning firms and staff shortages |
-| sidehustleschool.com "Failure Friday" trade show OR wholesale OR supplier OR "too much inventory" (harvest 'See also' links) | 0 | 0 | – | rule 54(a): failure harvest, max 2 episodes per run |
+| bljesak.info/klix.ba/n1info.ba agencija za upravljanje apartmanima vlasnik Mostar OR Sarajevo OR Neum posteljina čišćenje sezona | 1 | 0 | 0 | run 21: Bljesak Apr 2026 'Od dva stana do 500 jedinica' is a promo text (Promotivni tekst) on Hit Booker = S-128's business (from 2 flats in 2018 to ~250 properties / 500+ units in BiH, Croatia, Montenegro); not logged (rules 23, 10); Airbnb no-strip rule and a Bjelašnica cleaner job ad |
+| bljesak.info/klix.ba/n1info.ba zatvorio apartmane OR prodao apartman iznajmljivač ne isplati se Mostar Sarajevo | 1 | 0 | 0 | DROP: S-133's article again, Neum register and tax pieces |
+| glasistre.hr/novilist.hr/zadarskilist.novilist.hr servis čišćenje apartmana vlasnica otvorila firmu posteljina pranje radnici | 1 | 0 | 0 | DROP: Zadarski list piece is Blistal again (S-131 person); Croatian cleaning-firm seam exhausted |
+| monitor/reporter/citizens/euronews kompani pastrimi apartamente Tiranë Durrës mungesë punonjësish pronari | 1 | 2 | 2.0 | run 21: Monitor Dec 2024 'Në hall për pastrim, tarifat arrijnë në 1,000 lekë/orë' → S-134 (Debora S Clean), S-135 (placement agency); closed gap 45 |
+| sidehustleschool.com "Failure Friday" trade show OR wholesale OR supplier OR "too much inventory" (harvest 'See also' links) | 1 | 0 | 0 | run 21: eps 3352, 1973, 3310, 2484 logged; 1798 = 3352 rerun; 2015 (Amazon ban), 2162 (maple syrup theft), 2498 not import/wholesale (rule 15); DROP |
+| **Run 21 (2026-11-29)** (first five rows above were queued in run 20) | | | | |
+| monitor/reporter/citizens/euronews/faktoje korrier pagesa në dorëzim dyqan online para vonohen shitësit ankohen | 1 | 0 | 0 | DROP: gap 37 not indexed; S-051's 2018 article and courier PR (AliExpress parcels) |
+| monitor/reporter/citizens/prishtinainsight/euronews/faktoje dyqan online mbylli importonte nga Turqia humbi pronari rrëfen | 1 | 0 | 0 | gap-1 search (rule 45): market pieces only |
+| failory.com failed ecommerce store home goods inventory supplier interview | 1 | 0 | 0 | DROP: Ropero, Vivalatina, ToyGaroo logged; Fab, Beardbrand, Combat Flip Flops VC or large |
+| cdm.me/rtcg.me/bankar.me vlasnici apartmana Budva Kotor Ulcinj posteljina peškiri pranje troškovi | 1 | 0 | 0 | new country: CdM pages Cloudflare-blocked (2020 Budva owner on costly cleaning; hoteliers on blocked Asian seasonal workers), summary only, not logged (rule 2); gap 48 |
+| startupcafe.ro/zf.ro/wall-street.ro afacere lenjerie prosoape pensiuni hoteluri regim hotelier firma | 1 | 1 | 1.0 | new source: StartupCafe 2016 → S-138 (Promar Textil linen rental, relevance 2); other results are host how-tos and ANAF data (22,000+ Romanian hosts, 260m lei 2023-24) |
+| reporter/citizens/faktoje/euronews/kosovo2.0/prishtinainsight shitëse Instagram porosi të kthyera korrieri humbje | 1 | 0 | 0 | DROP: fraud and politics news |
+| monitor/euronews/reporter/citizens "Debora S Clean" Blerina Gjyriqi pastrim (name snowball) | 1 | 2 | 2.0 | run 21: Monitor Mar 2026 'Në hall për pastrim… kushton më shtrenjtë se në Greqi' → S-136 (Mario Professional Cleaning), S-137 (Silvio); snowball on a named interviewee works on Monitor |
+| euronews/reporter/monitor/citizens/faktoje/balkanweb Theth Valbonë bujtina blejnë çarçafë peshqirë Shkodër furnizim | 1 | 0 | 0 | gap 41: logged Alps pieces again; 2021 BIRN cooks piece already logged |
+| **New for run 22** | | | | |
+| monitor.al Flet drejtuesja kompania e pastrimit hotele qira ditore klientë OR "kompania e pastrimit" tregon për Monitor | 0 | 0 | – | rule 55(a): more Monitor service-trade pieces with named heads (pastrim, lavanderi, mirëmbajtje) |
+| monitor.al "Në hall për" OR "mungesa e fuqisë punëtore" hotele furnizues tekstile pronari | 0 | 0 | – | rule 55(a): Monitor labour-shortage series across trades that serve hotels |
+| monitor/citizens pronarët e apartamenteve me qira ditore pastrojnë vetë kosto ndërrimi çarçafët | 0 | 0 | – | gap 47 (L-049) |
+| rtcg.me/bankar.me privatni smještaj vlasnici Budva Ulcinj troškovi čišćenje posteljina | 0 | 0 | – | gap 48: one try, then drop Montenegro |
+| startupcafe.ro afacere mică pensiune OR apartamente regim hotelier proprietar a renunțat OR a închis | 0 | 0 | – | rule 55(b): Romanian small-host and supplier stories (L-035 parallel, failures) |
 | **(Run-9 queue, results above)** | | | | |
 | monitor.al (allowed_domains) qira ditore pronarja tregon hoqi dorë apartament Durrës OR Vlorë OR Sarandë | 1 | 0 | 0 | run 9: only the run-8 articles (Entela = S-057, Suela = S-058) and price/occupancy pieces |
 | monitor.al (allowed_domains) Arrijnë 50 milionë euro fitimet qira ditore 2026 / "Konkurrenca me hotelet dhe informaliteti" | 1 | 0 | 0 | run 9: data only (27.7k listings H1 2026, +4.2% vs 2025 average, +1.1k units; hotels hold 22% of ~285k beds); no named managers (gap 23) |
@@ -398,8 +417,8 @@ interviews. Open-web Bulgarian, Romanian and Kosovo-towel-maker queries gave 0 i
 
 | Source | Uses | Yield | Notes |
 |---|---|---|---|
-| Failory (interviews + "31 failed e-commerce startups" list page) | 11 | 0.82 | S-008, S-009, S-013, S-021, S-022, S-023, S-039, S-047, S-048 (run 6); runs 7 and 10: 0 (run 10: only duplicates and relevance-2 SaaS/food); mostly US/UK/Mexico/India |
-| Side Hustle School (episode pages incl. full transcripts) | 6 | 1.17 | S-011, S-012, S-017, S-018, S-025, S-026; run 3 stories only relevance 2-3 (rule 15); run 7: 2 duplicates (rule 29) ; run 20: S-132 (ep. 3352, cancelled wholesale fair); pages carry 'See also' links to related Failure Friday episodes (rule 54) |
+| Failory (interviews + "31 failed e-commerce startups" list page) | 12 | 0.75 | S-008, S-009, S-013, S-021, S-022, S-023, S-039, S-047, S-048 (run 6); runs 7 and 10: 0 (run 10: only duplicates and relevance-2 SaaS/food); mostly US/UK/Mexico/India |
+| Side Hustle School (episode pages incl. full transcripts) | 7 | 1.0 | S-011, S-012, S-017, S-018, S-025, S-026; run 3 stories only relevance 2-3 (rule 15); run 7: 2 duplicates (rule 29) ; run 20: S-132 (ep. 3352, cancelled wholesale fair); pages carry 'See also' links to related Failure Friday episodes (rule 54) |
 | Kosovo 2.0 (archive.kosovotwopointzero.com readable; main site loads by JS) | 3 | 0.67 | S-019, S-020; runs 3-4: 0 |
 | Serbian mainstream news on apartment owners (Kurir Biznis "nekretnine", Forbes Srbija "novac"; readable by curl; Kurir body text sits in the page's JSON) | 8 | 0.5 | run 19: 0 from 2 seller-side queries (linen-business start, bedding-shop closure: lifestyle tips and factory exits); run 18: S-118, S-119 from 4 searches (Belgrade host and agency; relevance 3); run 17: S-111, S-112 (buyer evidence, relevance 3-4); many Kurir/nova pieces retell anonymous Reddit or Facebook posts (rule 35) |
 | Croatian news (Novi list; "promo-sadrzaji" and "ostalo/promo" pages are advertorials; index.hr, dnevnik.hr, glasistre.hr, zadarskilist.novilist.hr accepted; jutarnji.hr and slobodnadalmacija.hr refused) | 9 | 1.0 | run 20: S-129, S-130 (Glas Istre 2023), S-131 (Glas Istre 2024) from 2 searches, cleaning firms capped by staff; run 19: S-121 (Zadarski list 2024 news, a laundry owner on peers who close) from 3 searches (opening and fit-out queries return promo); run 18: S-113 (2017 news), S-114 (2021 promo) from 3 searches (2 refused or fraud-only); run 17: S-109, S-110 from one 2019 promo article (market evidence only, rule 51) |
@@ -411,7 +430,7 @@ interviews. Open-web Bulgarian, Romanian and Kosovo-towel-maker queries gave 0 i
 | Monitor.al closure surveys (named owners of closed businesses) | 3 | 2.0 | S-036, S-037, S-038 (run 5, 2020 COVID survey, shock-driven); S-043, S-044, S-045 (run 6, February 2018 survey, no shock); count each article as one source; run 7: no other waves indexed |
 | Monitor.al supplier interviews ("Flet <name>, administrator/e ...") | 3 | 0.33 | S-046 (run 6, Gjergji H. Tekstil); named Albanian firms, self-reported, no financials |
 | Albanian inland heritage-town reportage (Monitor 2023 returnees feature on Berat/Korçë/Voskopojë, BIRN 2021 Gjirokastër bazaar piece; Euronews Albania Korçë year-end reports; readable by curl) | 6 | 0.83 | run 20: S-127 (Euronews Korçë) from 5 searches; Përmet/Leskovik, Shkodër, Dardhë and returnee follow-ups gave 0 (rule 54(d)); run 19: S-122, S-123, S-125, S-126 from 1 search (+1 follow-up 0); names small hotel owners (buyer evidence) and bazaar sellers |
-| Monitor.al sector features (several named sellers quoted per article) | 10 | 1.9 | run 15: S-098 (Aug 2025 Durrës hotel-season feature, market evidence) from 1 search; run 12: S-080 (2021 toys), S-081 (2022 e-commerce informality), S-082 (Nov 2025 tourism stock; relevance 2) from 9 monitor.al searches, 6 of which returned only logged or data articles; run 11: S-077 (Jan 2026 clothing), S-078 and S-079 (2019 used-clothing and cosmetics, via a street-name query); run 10: S-070-S-072 (2019 used clothing), S-073 (2019 furniture), S-074, S-075 (2026 sanitary ware), S-076 (2019 online retail); run 9: S-063, S-064; run 8: S-056; run 7: S-051-S-053; count each article as one source; rules 27, 38 |
+| Monitor.al sector features (several named sellers quoted per article) | 12 | 1.92 | run 21: S-134-S-137 from the Dec 2024 and Mar 2026 cleaning-trade features (2 searches; the second a snowball on an interviewee's name); run 15: S-098 (Aug 2025 Durrës hotel-season feature, market evidence) from 1 search; run 12: S-080 (2021 toys), S-081 (2022 e-commerce informality), S-082 (Nov 2025 tourism stock; relevance 2) from 9 monitor.al searches, 6 of which returned only logged or data articles; run 11: S-077 (Jan 2026 clothing), S-078 and S-079 (2019 used-clothing and cosmetics, via a street-name query); run 10: S-070-S-072 (2019 used clothing), S-073 (2019 furniture), S-074, S-075 (2026 sanitary ware), S-076 (2019 online retail); run 9: S-063, S-064; run 8: S-056; run 7: S-051-S-053; count each article as one source; rules 27, 38 |
 | Manager / linen-service company pages and advertorials (Greece; Croatia run 6; Romania run 7) | 4 | 0.75 | S-040, S-041 (run 5); offers, not outcomes (rule 23) |
 | Host forums (airhostsforum `.json`, BiggerPockets) | 3 | 1.0 | S-003, S-015, S-016; buyer voices, anecdote |
 | Starter Story | 3 | 0.67 | S-001, S-004; site search via WebSearch weak |
@@ -421,7 +440,9 @@ interviews. Open-web Bulgarian, Romanian and Kosovo-towel-maker queries gave 0 i
 | Monitor.al short-term-rental market features (named hosts, managers, fit-out firms) | 3 | 2.0 | run 17: 0 (English-title query returned logged articles and a 2024 data piece); run 16: S-104, S-105 (June 2025 feature, found via its English index title; rule 37 was too strict); run 8: S-057, S-058 (Feb 2025), S-059, S-060 (May 2022); buyer evidence (rule 7, rule 31) |
 | Forbes Srbija "mali biznis" section (forbes.n1info.rs; readable by curl) | 9 | 0.33 | run 16: 0 (S-065/S-066 again; forbes.n1info.ba chain news); run 12: 0 (S-065 again); run 11: 0 from 3 searches (only S-065 again); exhausted, rule 43; run 10: S-068 (DaLux) from the 2024 "Opekao sam se" piece; S-065/S-066 again; run 9: S-065 (Ana Nešić), S-066 (Zanateria); rules 36, 39 |
 | biznis.rs small-retailer profiles (outside the "99" series) | 3 | 0.67 | run 12: 0 (paint maker, minimarket chain, sewing-machine importer: relevance 2); run 9: S-067 (Family, Kraljevo); run 10: S-069 (Miranita, Ljig) |
-| Bosnian news (Bljesak.info, Klix.ba, N1 BiH; readable by curl) | 1 | 2.0 | run 20: S-128 (Mostar villa agency, 2026), S-133 (Sarajevo host, 2018); new country source |
+| Bosnian news (Bljesak.info, Klix.ba, N1 BiH; readable by curl; Bljesak 'Promotivni tekst' pages are advertorials) | 3 | 0.67 | run 21: 0 from 2 (Hit Booker promo = S-128's business; S-133's article again); run 20: S-128 (Mostar villa agency, 2026), S-133 (Sarajevo host, 2018); new country source |
+| Romanian business news (StartupCafe.ro; readable by curl) | 1 | 1.0 | run 21: S-138 (Promar Textil, 2016, relevance 2) |
+| Montenegrin news (CdM: Cloudflare-blocked) | 1 | 0 | run 21: summaries only (rule 2); try rtcg.me once (gap 48) |
 | Pet trade press (Pet Age) | 1 | 0 | distributor news, no small dealer |
 | STR trade press (ShortTermRentalz, BizTimes, PhocusWire) | 2 | 0.5 | S-002 |
 | YourStory (India SMB stories) | 1 | 1.0 | S-014; bot check, use search snippets |
@@ -654,3 +675,16 @@ interviews. Open-web Bulgarian, Romanian and Kosovo-towel-maker queries gave 0 i
     run, and spend the other Albanian searches on new trade angles (cleaning firms, gap 45; couriers, gap 37); (e) facts seen only in a
     search summary (e.g. 'over 98% booked', '800 beds') may go into `gaps.md` marked "as reported in search results", never into a
     story; (f) Kallxo stays blocked: log its leads in `gaps.md` only. (run 20)
+55. **Monitor's labour-shortage and service-trade features still hold unlogged named Albanian firms; snowball on interviewees' names**
+    (run 21: a gap-45 query found Monitor's Dec 2024 cleaning-trade piece, S-134, S-135, and a search on the CEO's name found its
+    Mar 2026 follow-up with two more firms, S-136, S-137, while 11 other searches gave 0 relevant stories; Bosnian, Croatian, courier,
+    gap-1, Instagram-COD and failure-harvest queries are exhausted). Run 22: (a) up to 4 monitor.al searches on service trades that
+    serve hotels and flats (cleaning, laundry, maintenance, hotel suppliers) using Monitor's series wording ("Në hall për",
+    "mungesa e fuqisë punëtore", "tha për Monitor"), and for every named head in a hit, 1 follow-up search on that name (max 2 per
+    run); grep names first (rule 41); (b) 1-2 searches on StartupCafe.ro for Romanian small hosts and their suppliers (new source; log
+    large firms at relevance 2 only); (c) Bosnian and Croatian searches capped at 1 each (both seams gave 0 in run 21); Bljesak pages
+    labelled "Promotivni tekst" are advertorials (rule 23); (d) cdm.me is Cloudflare-blocked: never fetch it, and try rtcg.me at most
+    once (gap 48); (e) failures: keep the rule-54 limit (max 2 harvest searches) and record the count in gap 20; Side Hustle School and
+    Failory lists are exhausted for import/wholesale failures, so use the 2 failure searches on new failure lists (e.g. Romanian or
+    Serbian "firme închise"/"zatvorene firme" features naming owners) or skip them. Run 21 logged 5 stories (4 at relevance 4-5): not
+    low yield, but below the 8-15 aim. (run 21)

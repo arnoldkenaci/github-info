@@ -6,6 +6,11 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
 - ~~Linen replacement rate by host type~~: answered in run 2 by L-005 (medium; S-003, S-016). Follow-up kept as gap 2b.
 - ~~Side business next to a day job~~: answered by L-012 (high) and L-011 (medium). When to quit the job is
   still unknown but not blocking the plan.
+- ~~Gap 45: do Tirana cleaning firms turn away work for lack of staff, as Croatian ones do?~~: answered in run 21 by L-048
+  (now Albanian evidence too; medium): a Tirana placement agency could not find cleaners for three hotels in two months after 80% of
+  its women emigrated (S-135); two Tirana cleaning firms are short of staff, one with margins of at most 10% (S-136, S-137); a third
+  says most daily-rental owners will not pay 1,000 lek an hour and clean themselves (S-134, new L-049). Still worth asking 2-3 Tirana
+  cleaning firms whether they would refer or resell kits (user's call; L-026).
 
 ## Open
 1. **Failures in Albania/Kosovo/Balkans** (top priority; rules 11, 13). First Balkan failure found in run 3: S-024
@@ -79,6 +84,9 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
    0 failures for the fourth run. Gap stays with the user's accountant and couriers (rule 45).
    Run 20: the gap-1 search (Kosovo online shop importing from Turkey, closed) returned trade statistics and a Kallxo piece on a
    Kosovo sportswear maker that began by importing from Turkey (Kallxo is Cloudflare-blocked, rule 47; lead only, not logged).
+   Run 21: the gap-1 search (Albanian/Kosovo online shop importing from Turkey that closed, Albanian wording) returned Monitor
+   market pieces only (Turkey the main supplier for small Tirana retailers; one shop moved online-only to cut costs, unnamed, as
+   reported in search results). 0 failures for the sixth run.
 2. **Selling supplies to hosts and property managers in Europe/Balkans.** Partly answered: L-004, L-006, L-017 (US only).
    Missing: what price premium hosts accepted over cheap retail; how sellers found hosts (Facebook groups? cleaners?
    managers?); a Balkan example. Run 3: first European buyer evidence (S-027, France: conciergerie owns hotel linen
@@ -209,6 +217,9 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     Survivor-worded queries returned staff-shortage stories instead (S-129-S-131). Rule 54: stop open-ended failure searching;
     harvest failures from known failure-list pages and Side Hustle School 'See also' links (2 per run max), and record
     failure balance as a known limit of the indexed web, not a reason for more searches.
+    Run 21: 29 / 22 / 87. No new failure for the sixth run (0 from 2 harvest searches: Side Hustle School Failure Friday and Failory
+    lists returned only logged episodes and interviews). All four new Albanian stories are struggling-but-open service firms
+    (mixed). Known limit recorded, as rule 54 asks; no extra failure searches added.
 21. **Local towel maker as a fallback supplier** (new, run 7): Florjan-V (Viktor Marku) held about a quarter of
     Albania's towel market in 2006 (S-049, USAID). Does it or another Albanian/Kosovar towel maker still produce, at
     what price and minimum? A local maker could cover emergencies (L-003) and avoid the EUR.1 question for towels
@@ -328,12 +339,14 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
 44. **Do Tirana/Durrës managers switch suppliers and leave unpaid bills, as Croatian laundry customers do?** (new, run 19; L-029):
     a Zadar-area laundry owner says some customers move from one new laundry to the next leaving bills unpaid (S-121). Ask
     Gjergji H. Tekstil, cleaning firms and laundries on the call list whether they have had unpaid manager accounts (user's call).
-45. **Do Tirana/Durrës cleaning firms and laundries turn away work for lack of staff, as Croatian ones do?** (new, run 20; L-048
-    medium, Croatian evidence only): three Croatian cleaning firms and a Zadar laundry are capped by workers (S-121, S-129-S-131).
-    If Albanian ones are too, managers will value a kit that cuts turnover time (pre-packed set per bed, spare set per flat) and
-    cleaning firms are a channel that wants fewer laundry runs, not a competitor. Ask 2-3 Tirana cleaning firms (user's call);
-    at most 1 search per run (Monitor/Reporter "pastrim apartamente mungesë punonjësish").
 46. **Are managers' booking windows shortening in Albania too?** (new, run 20; from S-128): a Mostar villa agency says guests now
     book 4-5 weeks ahead instead of 2-3 months, so managers learn occupancy late. If Tirana/Durrës managers also decide late,
     they will order refills at short notice: keep a small refill stock in Tirana rather than ordering per request (our
     inference). Ask managers on the call list (user's call).
+47. **Who does the turnovers in Tirana's single-flat daily rentals, and what do those owners spend on linen a year?** (new, run 21;
+    L-049 low, S-134 only): a Tirana cleaning firm says most daily-rental owners will not pay 1,000 lek an hour and clean the flat
+    themselves. Ask 5 single-flat owners (user's call) who cleans, how many sets they keep, and what they paid for linen last year;
+    it sets the price of the small kit. At most 1 search per run (Monitor/Citizens "pronarët e apartamenteve pastrojnë vetë").
+48. **Montenegro (Budva, Ulcinj) as a comparison market** (new, run 21): CdM pieces on private-accommodation owners (a Budva owner
+    on costly cleaning and laundry in 2020; hoteliers on blocked Asian seasonal workers) are Cloudflare-blocked, so nothing was
+    logged (rule 2). Try rtcg.me or bankar.me once; if they also give only summaries, drop Montenegro.
