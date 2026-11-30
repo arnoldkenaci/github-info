@@ -1,6 +1,10 @@
 # Search strategy (self-updated each run)
 
 Yield = new relevant stories ÷ times used. Drop at 0 after 2 uses.
+Run 26 shortlist (best yield first): Radio Evropa e Lirë (evropaelire.org) broad queries whose result lists surface profiles across
+REL's Tirana, Prishtina, Skopje and Montenegro desks (run 25: 8 stories from 11 REL/Top Channel searches; the 'online Instagram porositë'
+and 'Shkodër/Pukë/Dibër returnee' queries gave 2 each; read with the <p>-extractor, date from the first datetime attribute). Run 25:
+REL failure wording, Fishtë snowball, Kosovo shops/Temu, Theth supplies, Rugova and Top Channel gave 0.
 Run 25 shortlist (best yield first): Radio Evropa e Lirë (evropaelire.org) Albanian human-interest profiles of returnees who opened
 guesthouses or small businesses (run 24: S-147, S-148, S-150 from 4 searches; pages read with curl | grep '<p>'), Telegrafi reposts of REL
 Kosovo reports (run 24: S-149). Run 24: Bulgarian (3), Montenegro (rtcg), StartupCafe, Rugova (2nd), Albanian TV laundry and open-web
@@ -460,12 +464,25 @@ interviews. Open-web Bulgarian, Romanian and Kosovo-towel-maker queries gave 0 i
 | evropaelire.org u kthye nga emigracioni hapi bujtinë agroturizëm turistët rezervime Booking Shqipëri | 1 | 2 | 2.0 | run 24: → S-148 (Neomalsore, Shala), S-150 (Kukës returnee farmer, near-failure); best query of the run |
 | evropaelire.org mbylli biznesin shiste online Instagram humbje tregon Shqipëri Kosovë | 1 | 0 | 0 | run 24 (failure-worded, counted with the 3 above as exploration): Kosovo scam and closure-statistics pieces; no named seller |
 | evropaelire.org pronari i dyqanit tregon shitjet ranë qiraja Temu mallra nga Turqia biznes i vogël | 1 | 0 | 0 | run 24: S-150's article again and a 2019 Kosovo statistics piece (one thin shop quote, not logged) |
-| **New for run 25** | | | | |
-| evropaelire.org bujtinë OR agroturizëm pronari u kthye Shkodër OR Pukë OR Dibër OR Përmet OR Kelmend | 0 | 0 | – | rule 58(a): REL Albanian returnee-host profiles in new areas |
-| evropaelire.org u kthye investoi biznes zhgënjim mbylli OR hoqi dorë Shqipëri | 0 | 0 | – | rule 58(b): the one failure search, on the returnee-disappointment seam that gave S-150 |
-| evropaelire.org Fishtë OR Zadrimë OR Lezhë agroturizëm bujtina turistët | 0 | 0 | – | rule 58(a): snowball on S-147's cluster (gap 38) |
-| evropaelire.org dyqan OR biznes i vogël pronari Prishtinë OR Prizren online shitje konkurrenca | 0 | 0 | – | rule 58(c): Kosovo small sellers through REL's Kosovo desk |
-| top-channel.tv qira ditore pronari apartament menaxher Tiranë OR Durrës tregon 2026 | 0 | 0 | – | rule 58(d): Top Channel reads with grep '<p>'; buyer evidence under the rule-52(c) cap |
+| **Run-25 queue (results)** | | | | |
+| evropaelire.org bujtinë OR agroturizëm pronari u kthye Shkodër OR Pukë OR Dibër OR Përmet OR Kelmend | 1 | 2 | 2.0 | run 25: → S-151 (m-Kanda, Shkodër returnee ice-cream shop), S-152 (shepherd supplying Theth guesthouses); best query of the run (tied) |
+| evropaelire.org u kthye investoi biznes zhgënjim mbylli OR hoqi dorë Shqipëri | 1 | 0 | 0 | run 25 failure search: Zvërnec, energy prices and capital-flight news; no named owner. DROP (REL failure wording has given 0 in runs 24-25) |
+| evropaelire.org Fishtë OR Zadrimë OR Lezhë agroturizëm bujtina turistët | 1 | 0 | 0 | run 25: only S-147, S-148 again and a Zadrimë pottery workshop and weaving pieces (craft, not logged). DROP |
+| evropaelire.org dyqan OR biznes i vogël pronari Prishtinë OR Prizren online shitje konkurrenca | 1 | 0 | 0 | run 25 (run as '... Temu', failure-leaning): 2018-2023 statistics, women's-fair and cash-register-cost pieces; no seller story. DROP |
+| top-channel.tv qira ditore pronari apartament menaxher Tiranë OR Durrës tregon 2026 | 1 | 0 | 0 | run 25: crime and seized-asset stories plus the logged July 2026 data piece. DROP; Top Channel gives data, not owners |
+| evropaelire.org Përmet turistët bujtina hotel pronari tregon ushqim vendas | 1 | 2 | 2.0 | run 25: no Përmet owner, but the result list gave S-153 (Seven Sisters, Skopje) and S-154 (Kosovo guide on bed shortage) |
+| evropaelire.org Theth OR Valbonë bujtina pronarët sezoni furnizimi rruga turistët dimër | 1 | 0 | 0 | run 25: S-152's article and tourism statistics. DROP |
+| evropaelire.org punëtori tekstili rrobaqepëse pronarja porositë biznes familjar Shqipëri Kosovë Maqedoni | 1 | 1 | 1.0 | run 25: labour-shortage pieces; → S-155 (Rigga shoes, Pejë) |
+| evropaelire.org Rugovë OR Bogë OR Sharr bujtinë pronari turistët shtretër investim Kosovë | 1 | 0 | 0 | run 25: a Jan 2024 Bogë piece with anonymous villa owners (gap 50, not logged) |
+| evropaelire.org nisi biznesin online Instagram porositë dërgesa pronarja tregon Shqipëri OR Kosovë OR Maqedoni | 1 | 2 | 2.0 | run 25: → S-156 (Kreshnik Cena, Tirana shoemaker selling via Facebook/Instagram), S-158 (Kosovo online buyers, 2025); best query of the run (tied) |
+| evropaelire.org Strugë OR Ohër OR Dibër apartamente turistët pronari sezoni Maqedoni e Veriut shqiptarët | 1 | 1 | 1.0 | run 25: Ohrid/Struga labour pieces; → S-157 (Ulcinj beach leaseholders, Feb 2025) |
+| **New for run 26** | | | | |
+| (no search) harvest the 'see also' links at the foot of REL articles already read (S-151-S-158 pages), one fetch each | 0 | 0 | – | rule 59(a), gap 55 |
+| evropaelire.org zanat punishte artizan porosi online Facebook Instagram Shqipëri Kosovë | 0 | 0 | – | rule 59(a): snowball on S-155/S-156 makers who sell direct online |
+| evropaelire.org Ulqin OR Tuz apartamente pronarët sezoni turistët qiradhënësit | 0 | 0 | – | rule 59(b): REL's Albanian desk in Montenegro (S-157) on renters, buyer evidence under the cap |
+| evropaelire.org rregullat e reja qira ditore OR apartamente turistike pronarët tatim regjistrim | 0 | 0 | – | rule 59(c), gap 54: confirm L-050 with an Albanian or Kosovo case |
+| evropaelire.org bujtinë OR shtëpi pritjeje Deçan OR Junik OR Dragash OR Prizren pronari turistët | 0 | 0 | – | rule 59(b): Kosovo mountain guesthouses in areas not yet logged (gap 50) |
+| evropaelire.org biznes familjar Tetovë OR Gostivar OR Kërçovë pronari tregon shitje | 0 | 0 | – | rule 59(b): North Macedonia's Albanian desk (S-153 came from there) |
 | **(Run-9 queue, results above)** | | | | |
 | monitor.al (allowed_domains) qira ditore pronarja tregon hoqi dorë apartament Durrës OR Vlorë OR Sarandë | 1 | 0 | 0 | run 9: only the run-8 articles (Entela = S-057, Suela = S-058) and price/occupancy pieces |
 | monitor.al (allowed_domains) Arrijnë 50 milionë euro fitimet qira ditore 2026 / "Konkurrenca me hotelet dhe informaliteti" | 1 | 0 | 0 | run 9: data only (27.7k listings H1 2026, +4.2% vs 2025 average, +1.1k units; hotels hold 22% of ~285k beds); no named managers (gap 23) |
@@ -500,8 +517,8 @@ interviews. Open-web Bulgarian, Romanian and Kosovo-towel-maker queries gave 0 i
 | Monitor.al short-term-rental market features (named hosts, managers, fit-out firms) | 3 | 2.0 | run 17: 0 (English-title query returned logged articles and a 2024 data piece); run 16: S-104, S-105 (June 2025 feature, found via its English index title; rule 37 was too strict); run 8: S-057, S-058 (Feb 2025), S-059, S-060 (May 2022); buyer evidence (rule 7, rule 31) |
 | Forbes Srbija "mali biznis" section (forbes.n1info.rs; readable by curl) | 9 | 0.33 | run 16: 0 (S-065/S-066 again; forbes.n1info.ba chain news); run 12: 0 (S-065 again); run 11: 0 from 3 searches (only S-065 again); exhausted, rule 43; run 10: S-068 (DaLux) from the 2024 "Opekao sam se" piece; S-065/S-066 again; run 9: S-065 (Ana Nešić), S-066 (Zanateria); rules 36, 39 |
 | biznis.rs small-retailer profiles (outside the "99" series) | 3 | 0.67 | run 12: 0 (paint maker, minimarket chain, sewing-machine importer: relevance 2); run 9: S-067 (Family, Kraljevo); run 10: S-069 (Miranita, Ljig) |
-| Radio Evropa e Lirë, Albanian service (evropaelire.org; Tirana and Prishtina desks; readable with curl, take the '<p>' lines) | 4 | 0.75 | run 24 (new): S-147, S-148, S-150 from 4 searches; human-interest profiles of returnees name the person, place and date; 2 searches on shops/Temu and online closures gave 0 |
-| Top Channel (top-channel.tv; readable with curl, '<p>' lines) | 1 | 0 | run 24: market data only (lockboxes, July 2026 occupancy, draft registration law) |
+| Radio Evropa e Lirë, Albanian service (evropaelire.org; Tirana, Prishtina, Skopje and Montenegro desks; readable with curl, take the '<p>' lines) | 14 | 0.86 | run 25: S-151-S-158 from 10 searches (2 failure-worded gave 0); human-interest profiles of makers and returnees, success-biased; | run 24 (new): S-147, S-148, S-150 from 4 searches; human-interest profiles of returnees name the person, place and date; 2 searches on shops/Temu and online closures gave 0 |
+| Top Channel (top-channel.tv; readable with curl, '<p>' lines) | 2 | 0 | run 25: crime and seized-asset news; stop (data only); | run 24: market data only (lockboxes, July 2026 occupancy, draft registration law) |
 | Bosnian news (Bljesak.info, Klix.ba, N1 BiH; readable by curl; Bljesak 'Promotivni tekst' pages are advertorials) | 4 | 0.5 | run 22: 0 (Hit Booker again); run 21: 0 from 2 (Hit Booker promo = S-128's business; S-133's article again); run 20: S-128 (Mostar villa agency, 2026), S-133 (Sarajevo host, 2018); new country source |
 | Romanian business news (StartupCafe.ro; readable by curl; 'Business CheckIn' is a Banca Transilvania-sponsored series, rule 57) | 7 | 0.43 | run 24: 0 (closure query gave tax guides); stop StartupCafe (rule 58); | run 23: S-146 (Filip Decor, rel 3) from 2 series searches; run 22: S-139 (Social Spot, 2026 'Business CheckIn' interview) from 2 searches, plus 1 failure-list search (zf/wall-street/hotnews) with 0; run 21: S-138 (Promar Textil, 2016, relevance 2) |
 | Montenegrin news (CdM and bankar.me: Cloudflare-blocked; rtcg.me readable by curl, Latin text inside the Cyrillic URL; rtnk.me and standard.co.me give tourism-board data) | 5 | 0.4 | run 24: 0 (old association pieces); exhausted; | run 23: S-141 (TVCG Aug 2025, renters' association) from 2 searches; run 22: S-140 (RTCG July 2022, Budva owner) from 1 search; run 21: CdM summaries only (rule 2) |
@@ -792,3 +809,16 @@ interviews. Open-web Bulgarian, Romanian and Kosovo-towel-maker queries gave 0 i
     hosts and managers (data go to gaps, rule 56(f)); (e) never fetch old-news.bnr.bg (TLS fails; never bypass) or rtklive.com
     (Cloudflare); strip script/style before reading telegrafi.com; (f) if a founder page returns 404, do not log it, even when a search
     summary describes it (rule 2). (run 24)
+59. **REL is now the best seam, but it is success-biased and its failure wording is spent** (run 25: 8 stories, 6 at relevance 4-5,
+    from 9 REL searches on makers, returnees, Kosovo mountains and the Skopje and Montenegro desks, while 2 REL failure-worded searches,
+    the Fishtë snowball, Theth supplies, Rugova and Top Channel gave 0; 0 failures for the tenth run). Run 26: (a) before searching,
+    harvest the 'see also' links at the foot of REL pages already read (one fetch each, grep names first, rule 41), then up to 2
+    searches on makers and small sellers who sell direct or online (S-155, S-156 pattern); (b) up to 3 searches on REL desks not yet
+    worked (Montenegro's Albanian towns Ulcinj/Tuz, North Macedonia's Tetovë/Gostivar, Kosovo's Deçan/Junik/Dragash), buyer evidence
+    under the rule-52(c) cap; (c) 1 search for gap 54 (a rule change that squeezed Albanian or Kosovo hosts); (d) failures: no REL
+    failure wording; at most 1 failure search, and only on a new source type (court or bankruptcy notices reported in news, or a
+    Kosovo/Albanian podcast with a named founder who closed), then stop (rule 56(e)); (e) no more Top Channel searches (data only;
+    2 uses, 0 stories); (f) read REL pages with a <p>-paragraph extractor that strips script/style; the first datetime attribute is the
+    publication date; (g) maker stories (shoes, bakery, ice cream) are relevance 3-4 at most: they test lessons on capital, grants,
+    direct selling and labour, not host demand, so never let them push buyer-side gaps aside. (run 25)
+

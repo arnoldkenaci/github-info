@@ -235,6 +235,11 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     'pensiune a închis' query gave tax guides). The nearest case is S-150 (Kukës returnee farmer who regrets returning and thinks of
     leaving; mixed). Radio Evropa e Lirë's Albanian human-interest profiles (returnees who invested and were disappointed) are the
     one new seam that surfaced a near-failure; rule 58 gives it 1 failure search next run.
+    Run 25: 36 / 22 / 100. No new failure for the tenth run (2 failure-worded REL searches: 'returnee disappointed, closed' returned
+    Zvërnec and energy-price news; 'small shop vs online/Temu' in Kosovo returned statistics and a cash-register-cost piece). REL's
+    human-interest desk profiles people who stayed open, so it is success-biased like biznis.rs (rule 17). The nearest failure signal is
+    S-157 (Ulcinj beach leaseholders saying business is impossible at a tripled rent; outcome unknown). Known limit: failures are a
+    question for the user's accountant and courier contacts (gaps 1, 20), not for more searches.
 21. **Local towel maker as a fallback supplier** (new, run 7): Florjan-V (Viktor Marku) held about a quarter of
     Albania's towel market in 2006 (S-049, USAID). Does it or another Albanian/Kosovar towel maker still produce, at
     what price and minimum? A local maker could cover emergencies (L-003) and avoid the EUR.1 question for towels
@@ -345,6 +350,9 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     Euronews Albania "Njerëzit e fshatit").
     Run 19: Valbonë size known: about 100 hospitality businesses with about 1,000 beds (Tropojë municipality, 2021, in S-124's
     article); a Kelmend/Lëpushë search gave only S-115's 2020 article and travel pieces. Still nothing on how they buy linen.
+    Run 25: first sign of how Theth guesthouses are supplied: a Shkodër shepherd sells them milk, dairy and meat for six months a year
+    from pastures next to them (S-152, REL Dec 2023). Food comes from whoever brings it in season; linen buying is still unknown (user's
+    call in February).
 42. **Do Albanian managers run their own laundry, as Croatian ones do?** (new, run 18; S-114): a Rijeka manager says its own
     laundry and cleaning team win owners' trust. If Tirana operators wash in-house, they buy more spare sets per flat; if they
     use a laundry, the laundry is a channel. Ask on the call list (user's call).
@@ -386,6 +394,10 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     without power and a Bogë hotel owner says it recurs every year (as reported in search results; rtklive.com shows a Cloudflare
     challenge to curl). Brezovica's snowless 2022-23 winter (S-149) shows ski-village demand fails in warm years. Leave Rugova to the
     user's calls; no more Kosovo mountain searches unless a new outlet appears.
+    Run 25: an REL search on Rugova/Bogë found a Jan 2024 piece: unnamed Bogë villa owners said visa liberalisation had not cut visitor
+    numbers; one said numbers had fallen in recent years, another that only lack of snow cuts them (anonymous; not logged). A June 2026
+    REL piece quotes a Kosovo guide saying hikers cancel for lack of beds (S-154). So Kosovo mountain demand looks steady and capacity
+    short; still nothing on where guesthouses buy linen.
 51. **Are laundry and housekeeping costs rising fast enough to push owners to buy more linen sets?** (new, run 23): a 24chasa
     piece (paywalled) says a Plovdiv owner's sheet-and-towel laundry cost doubled in six months and a Chernomorets family hotel's
     maid wage rose from 900 to 1,500 leva (as reported in search results; not logged). If Tirana laundries are raising prices too,
@@ -402,3 +414,11 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     at building entrances as a sign of daily rentals (10 of 28 flats in one central entrance). Lockboxes in the kit may already be a
     commodity; check local prices (Merrjep, hardware shops, Temu) before pricing the lockbox inside the set; Chinese lockboxes pay 15%
     duty (albania-market-context).
+54. **Confirm L-050 (rule changes squeeze buyers' spending) in Albania or Kosovo** (new, run 25; from S-157, a Montenegrin beach-rent
+    case): find an Albanian or Kosovar host, guesthouse or operator who cut spending or closed after a new rule, rent or tax (e.g. the
+    2024-2026 fiscalisation of rentals, the draft e-Albania registration law, gap 52). Ask Tirana managers in the January calls what
+    new costs they expect in 2027 (user's call); at most 1 search per run (REL or Monitor 'rregullat e reja' + 'qira ditore').
+55. **Does REL have more Albanian small-maker and seller profiles with the online/delivery angle?** (new, run 25): REL's Tirana and
+    Prishtina desks gave three makers who sell direct (S-155 Pejë shoes, S-156 Tirana shoes via Facebook/Instagram, S-153 Skopje bakery)
+    and one returnee shop (S-151). Their pieces link to each other ('see also' links at the foot of each article): harvest those links
+    instead of new searches (one fetch each), and grep names first (rule 41).
