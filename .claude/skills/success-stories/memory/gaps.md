@@ -16,6 +16,8 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
   L-013, L-018); no linen or cleaning-cost detail. Montenegro adds shock evidence, not host-supply facts: no more searches planned
   unless a new gap needs a third coastal market.
 
+- ~~Gap 57: is REL carrying the playbook alone?~~: closed in run 27; Euronews Albania gave 4 relevance-4 stories (S-169-S-172).
+
 ## Open
 1. **Failures in Albania/Kosovo/Balkans** (top priority; rules 11, 13). First Balkan failure found in run 3: S-024
    (Serbian hardware shop, anonymous Reddit post retold by Kurir Biznis; anecdote). Still none from Albania or Kosovo,
@@ -244,6 +246,9 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     returned a 2018 VAT opinion and INSTAT data). Nearest failure signals: a Skopje quilt maker whose street fell from 15 shops to his one
     as imports took the market (S-166, 2015) and an Elbasan weaver who has nearly closed several times (S-161). Rule 60(d) moves the one
     failure search to Monitor's 2025-2026 closure surveys, the only source that ever named Albanian closures.
+    Run 27: 40 / 23 / 109. The Monitor closure search gave 0 (only the logged 2020 survey and 2025 aggregate data), but a Euronews Theth
+    query gave the first failure in twelve runs: an unnamed owner whose unpermitted guesthouse was demolished in July 2025 (S-172,
+    anecdote). Recent Albanian host failures show up in enforcement news, not closure surveys; rule 61(c) points the one failure search there.
 21. **Local towel maker as a fallback supplier** (new, run 7): Florjan-V (Viktor Marku) held about a quarter of
     Albania's towel market in 2006 (S-049, USAID). Does it or another Albanian/Kosovar towel maker still produce, at
     what price and minimum? A local maker could cover emergencies (L-003) and avoid the EUR.1 question for towels
@@ -429,6 +434,13 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     VAT threshold from 5 to 2 million lek in 2018 and INSTAT showed small firms' sales -1.9% that year (Reporter.al opinion and news, 2018-2019,
     https://www.reporter.al/2019/11/19/thellohet-kriza-e-biznesit-te-vogel/); Albania's accommodation VAT is 6% (Montenegro association, S-163).
     Next: 1 search on Albanian accommodation VAT or tourist tax (rule 60(c)); ask managers in January.
+    Run 27: first Albanian host case: Theth guesthouses built without permits were demolished in July 2025 and tourists left (S-172,
+    anecdote; L-050 n=4). Rule context with URLs: law 83/2026 froze construction in tourist zones in the 2026 season to 15 Sep
+    (https://euronews.al/pezullohen-punimet-e-ndertimit-ne-zonat-turistike-deri-me-15-shtator/); the July 2026 'Paketa e Maleve' legalises
+    only existing old mountain buildings (https://euronews.al/rama-takim-me-banoret-e-thethit-flet-per-shembjet-u-keqinterpretua-fjala-ime-per-legalizimet/);
+    the tax office's 2026 tourism plan flags hotels and guesthouses as high-risk on the 6% accommodation VAT (as reported in search results,
+    https://www.tatime.gov.al/shkarko.php?id=14427). The VAT open-web search found no host complaint. Still missing: a named Albanian host or
+    manager who cut spending after a tax or registration change; ask managers in January (user's call).
 55. **Does REL have more Albanian small-maker and seller profiles with the online/delivery angle?** (new, run 25): REL's Tirana and
     Prishtina desks gave three makers who sell direct (S-155 Pejë shoes, S-156 Tirana shoes via Facebook/Instagram, S-153 Skopje bakery)
     and one returnee shop (S-151). Their pieces link to each other ('see also' links at the foot of each article): harvest those links
@@ -440,6 +452,22 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     furniture, textile or appliance seller in Durrës/Shëngjin who serves diaspora owners (Monitor sanitary-ware and furniture features named
     emigrants as buyers before short-term investors, S-074, S-075), or ask Durrës building administrators how many flats belong to
     emigrants (user's call). At most 1 search per run (rule 60(b)).
-57. **Is REL now carrying the playbook alone?** (new, run 26): runs 24-26 took 21 of 21 stories from evropaelire.org or its reposts. One
+    Run 27: 2 searches, 0 stories. Data: Durrës had about 20% fewer diaspora and Kosovo visitors in 2025 (S-169); a Kosovar builder,
+    Uni Projekt (Fitim Bacaliu), invests up to 4 million euros a year in new blocks in Shëngjin and Lezhë because 'Albania has many ready
+    buyers' (REL, 24 Nov 2025, https://www.evropaelire.org/a/ikja-e-kapitalit-jashte-kosoves/33601259.html); Shqiptarja (undated) names
+    Poles, Czechs and Italians as Durrës's main recent flat buyers, mostly for daily rentals. Who buys new Shëngjin flats is still unknown:
+    ask Shëngjin developers' sales offices (user's call) and try 1 Euronews search (rule 61(b)).
+57. ~~**Is REL now carrying the playbook alone?**~~ (new, run 26; closed run 27): runs 24-26 took 21 of 21 stories from evropaelire.org or its reposts. One
     outlet's angle (human-interest, success-biased, many makers) can skew lessons. Run 27 spends at least 3 searches elsewhere (rule 60(e));
     close this gap when a run logs at least 3 relevance-4-5 stories from other outlets.
+    Run 27: closed. Euronews Albania gave 4 relevance-4 stories (S-169-S-172); REL gave 1 relevance-3 story. Keep REL to 3 searches a run
+    (rule 61(d)).
+58. **Are the guesthouse rooms being equipped permitted or legalisable?** (new, run 27; L-052 low, from S-172): Theth and Valbonë grew
+    room by room, often without permits; the inspectorate demolished unpermitted Theth guesthouses in July 2025, and the 2026 'Paketa e
+    Maleve' legalises only existing old buildings. Find out which Theth/Valbonë guesthouses applied for legalisation and how owners equip
+    new rooms built after the 2026 summer freeze (law 83/2026). Ask on each Alps call whether the rooms are new and permitted (user's call);
+    at most 1 search per run (rule 61(b)).
+59. **Do inland autumn-peak towns (Gjirokastër, Pogradec, Berat) restock in July-August?** (new, run 27; L-047, from S-170, S-171):
+    Gjirokastër was about 80% booked for September-October 2025 and Pogradec had foreign groups into November; individual travellers now
+    pick restored-house guesthouses over hotels. When do these owners buy towels and sheets, and from whom? Ask 3 Gjirokastër guesthouses in
+    July (user's call); 1 Euronews search on named owners (rule 61(a)).
