@@ -240,6 +240,10 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     human-interest desk profiles people who stayed open, so it is success-biased like biznis.rs (rule 17). The nearest failure signal is
     S-157 (Ulcinj beach leaseholders saying business is impossible at a tripled rent; outcome unknown). Known limit: failures are a
     question for the user's accountant and courier contacts (gaps 1, 20), not for more searches.
+    Run 26: 38 / 22 / 107. No new failure for the eleventh run (1 failure search on court/bankruptcy reporting in Albanian outlets
+    returned a 2018 VAT opinion and INSTAT data). Nearest failure signals: a Skopje quilt maker whose street fell from 15 shops to his one
+    as imports took the market (S-166, 2015) and an Elbasan weaver who has nearly closed several times (S-161). Rule 60(d) moves the one
+    failure search to Monitor's 2025-2026 closure surveys, the only source that ever named Albanian closures.
 21. **Local towel maker as a fallback supplier** (new, run 7): Florjan-V (Viktor Marku) held about a quarter of
     Albania's towel market in 2006 (S-049, USAID). Does it or another Albanian/Kosovar towel maker still produce, at
     what price and minimum? A local maker could cover emergencies (L-003) and avoid the EUR.1 question for towels
@@ -353,6 +357,8 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     Run 25: first sign of how Theth guesthouses are supplied: a Shkodër shepherd sells them milk, dairy and meat for six months a year
     from pastures next to them (S-152, REL Dec 2023). Food comes from whoever brings it in season; linen buying is still unknown (user's
     call in February).
+    Run 26: guesthouses near Elbasan order locally woven rag rugs and runners from a social-enterprise workshop (S-160, REL 2025): small
+    Albanian guesthouses do buy home textiles from small local makers. Where they buy towels and sheets is still unknown (user's call).
 42. **Do Albanian managers run their own laundry, as Croatian ones do?** (new, run 18; S-114): a Rijeka manager says its own
     laundry and cleaning team win owners' trust. If Tirana operators wash in-house, they buy more spare sets per flat; if they
     use a laundry, the laundry is a channel. Ask on the call list (user's call).
@@ -418,7 +424,22 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     case): find an Albanian or Kosovar host, guesthouse or operator who cut spending or closed after a new rule, rent or tax (e.g. the
     2024-2026 fiscalisation of rentals, the draft e-Albania registration law, gap 52). Ask Tirana managers in the January calls what
     new costs they expect in 2027 (user's call); at most 1 search per run (REL or Monitor 'rregullat e reja' + 'qira ditore').
+    Run 26: partly answered; L-050 is now medium (S-157, S-163 Montenegro accommodation VAT 7% to 15% in 2025, S-164 Kosovo energy
+    liberalisation doubling a producer's power bill), but still no Albanian host case. Context, not a story: Albania cut the small-business
+    VAT threshold from 5 to 2 million lek in 2018 and INSTAT showed small firms' sales -1.9% that year (Reporter.al opinion and news, 2018-2019,
+    https://www.reporter.al/2019/11/19/thellohet-kriza-e-biznesit-te-vogel/); Albania's accommodation VAT is 6% (Montenegro association, S-163).
+    Next: 1 search on Albanian accommodation VAT or tourist tax (rule 60(c)); ask managers in January.
 55. **Does REL have more Albanian small-maker and seller profiles with the online/delivery angle?** (new, run 25): REL's Tirana and
     Prishtina desks gave three makers who sell direct (S-155 Pejë shoes, S-156 Tirana shoes via Facebook/Instagram, S-153 Skopje bakery)
     and one returnee shop (S-151). Their pieces link to each other ('see also' links at the foot of each article): harvest those links
     instead of new searches (one fetch each), and grep names first (rule 41).
+    Run 26: largely answered. The 8 pages linked only 4 other REL articles (1 story, S-159); REL's result lists, not its 'see also' blocks,
+    hold the unlogged makers (S-160-S-162, S-166, S-167). Keep open only as 'search REL craft and fair reports' (rule 60(a)).
+56. **Do emigrant and Kosovar owners of Durrës/Shëngjin holiday flats order furnishings remotely, and from whom?** (new, run 26; L-051
+    low): two Elbasan weavers say most orders come from emigrants ordering from abroad (S-160, S-161), but both sell heritage crafts. Find a
+    furniture, textile or appliance seller in Durrës/Shëngjin who serves diaspora owners (Monitor sanitary-ware and furniture features named
+    emigrants as buyers before short-term investors, S-074, S-075), or ask Durrës building administrators how many flats belong to
+    emigrants (user's call). At most 1 search per run (rule 60(b)).
+57. **Is REL now carrying the playbook alone?** (new, run 26): runs 24-26 took 21 of 21 stories from evropaelire.org or its reposts. One
+    outlet's angle (human-interest, success-biased, many makers) can skew lessons. Run 27 spends at least 3 searches elsewhere (rule 60(e));
+    close this gap when a run logs at least 3 relevance-4-5 stories from other outlets.
