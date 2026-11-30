@@ -249,6 +249,10 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     Run 27: 40 / 23 / 109. The Monitor closure search gave 0 (only the logged 2020 survey and 2025 aggregate data), but a Euronews Theth
     query gave the first failure in twelve runs: an unnamed owner whose unpermitted guesthouse was demolished in July 2025 (S-172,
     anecdote). Recent Albanian host failures show up in enforcement news, not closure surveys; rule 61(c) points the one failure search there.
+    Run 28: 40 / 23 / 114. No new failure: the one Euronews failure search ('mbylli dyqanin ... qiraja taksat') returned tax-policy news and a
+    2020 Skopje lockdown piece whose shop survived (S-177, mixed). All 5 new stories are mixed; mixed now outnumber successes and failures
+    together (114 vs 63). Failure balance for the host-kit lessons now rests on S-172 (one anecdote); keep it as a question for the user's
+    calls (which guesthouses or managers stopped renting, and why).
 21. **Local towel maker as a fallback supplier** (new, run 7): Florjan-V (Viktor Marku) held about a quarter of
     Albania's towel market in 2006 (S-049, USAID). Does it or another Albanian/Kosovar towel maker still produce, at
     what price and minimum? A local maker could cover emergencies (L-003) and avoid the EUR.1 question for towels
@@ -457,6 +461,8 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     buyers' (REL, 24 Nov 2025, https://www.evropaelire.org/a/ikja-e-kapitalit-jashte-kosoves/33601259.html); Shqiptarja (undated) names
     Poles, Czechs and Italians as Durrës's main recent flat buyers, mostly for daily rentals. Who buys new Shëngjin flats is still unknown:
     ask Shëngjin developers' sales offices (user's call) and try 1 Euronews search (rule 61(b)).
+    Run 28: 1 Euronews/Shqiptarja search, 0 stories (building-safety and price news; Shqiptarja says Durrës emigrants and foreigners buy
+    flats to let by the day). Searching has not answered it in 3 tries: from run 29 it is a user's-call question only (rule 20).
 57. ~~**Is REL now carrying the playbook alone?**~~ (new, run 26; closed run 27): runs 24-26 took 21 of 21 stories from evropaelire.org or its reposts. One
     outlet's angle (human-interest, success-biased, many makers) can skew lessons. Run 27 spends at least 3 searches elsewhere (rule 60(e));
     close this gap when a run logs at least 3 relevance-4-5 stories from other outlets.
@@ -467,7 +473,25 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     Maleve' legalises only existing old buildings. Find out which Theth/Valbonë guesthouses applied for legalisation and how owners equip
     new rooms built after the 2026 summer freeze (law 83/2026). Ask on each Alps call whether the rooms are new and permitted (user's call);
     at most 1 search per run (rule 61(b)).
+    Run 28: 1 search, 0 owners named. As reported in search results (Shqiptarja, undated): the PM said about 300 Theth properties were
+    legalised and about 40 recently built unpermitted structures demolished; Paketa e Maleve applications go through e-Albania /
+    paketaemaleve.gov.al. New angle: informal rooms are also common in heritage towns: Gjirokastër's tax office said in Nov 2023 that most
+    rooms inside old houses had no registration and announced field checks (S-176, L-052 now medium but weak). Ask on every guesthouse call
+    whether the business has a NIPT and issues fiscal invoices.
 59. **Do inland autumn-peak towns (Gjirokastër, Pogradec, Berat) restock in July-August?** (new, run 27; L-047, from S-170, S-171):
     Gjirokastër was about 80% booked for September-October 2025 and Pogradec had foreign groups into November; individual travellers now
     pick restored-house guesthouses over hotels. When do these owners buy towels and sheets, and from whom? Ask 3 Gjirokastër guesthouses in
     July (user's call); 1 Euronews search on named owners (rule 61(a)).
+    Run 28: partly answered for timing, not for buying. Përmet: foreigners dominate the cooler months (S-174, Aug 2025); Korçë: a central
+    hotel fed by foreign agencies was booked to the end of November 2025, and Klarita Duni (Old Bazaar hotel, same article) said 2026
+    bookings had already begun in October (S-173). Sarandë's operators' head (Arben Çipa, Euronews 7 Sept 2024) says September rivals August
+    and older guests spend more. When and where these owners buy linen is still unknown: ask in July calls (user's call). No more searches on
+    timing; Euronews has answered it for five towns.
+60. **Does the staff shortage make inland hotels and guesthouses want ready-made room sets?** (new, run 28; L-048, from S-175): Gjirokastër
+    hotels hire pupils and students each season, lose trained staff every year, and some cut capacity. Would a pre-packed set per room
+    (sheets, duvet cover, pillowcases, towels in one bundle) save them training time, and would they pay for it? Ask the Gjirokastër
+    Hoteliers' Association (Gentian Bineri) and 2-3 members (user's call); at most 1 search per run for an owner who says so.
+61. **Who fits out Golem's new holiday flats?** (new, run 28; L-036): AirDNA via Euronews (11 Jun 2026) says Golem listings grew 34% to
+    about 1,400 units in a year, the fastest in Albania. Find the developers, agencies or furnishers who hand over furnished flats in Golem
+    and Durrës (user's call to 2-3 agencies; e.g. the Durrës agent quoted by Euronews in Mar 2025, Florjan Tahiri, says Italians are the
+    main tenants in Volga); 1 search per run on Golem developers' furnished-flat offers.
