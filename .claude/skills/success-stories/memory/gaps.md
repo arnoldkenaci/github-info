@@ -253,6 +253,11 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     2020 Skopje lockdown piece whose shop survived (S-177, mixed). All 5 new stories are mixed; mixed now outnumber successes and failures
     together (114 vs 63). Failure balance for the host-kit lessons now rests on S-172 (one anecdote); keep it as a question for the user's
     calls (which guesthouses or managers stopped renting, and why).
+    Run 29: 45 / 23 / 117. No new outright failure from 3 failure-aimed searches (abcnews.al closure wording returned crime news and a 2019
+    footballer; Infomercado's 'quebró' list gave recoveries; a Tbilisi importer query gave blogs). Two named business failures sit inside
+    recovery stories (S-181, a Lima T-shirt seller bankrupt on rent at 19; S-182's first shoe business, no reason given), logged as mixed and
+    success. Successes rose by 5 for the first time since run 25. Failure-hunting on the indexed web stays at its limit (rule 54): the user's
+    calls remain the way to fill this.
 21. **Local towel maker as a fallback supplier** (new, run 7): Florjan-V (Viktor Marku) held about a quarter of
     Albania's towel market in 2006 (S-049, USAID). Does it or another Albanian/Kosovar towel maker still produce, at
     what price and minimum? A local maker could cover emergencies (L-003) and avoid the EUR.1 question for towels
@@ -487,6 +492,11 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     bookings had already begun in October (S-173). Sarandë's operators' head (Arben Çipa, Euronews 7 Sept 2024) says September rivals August
     and older guests spend more. When and where these owners buy linen is still unknown: ask in July calls (user's call). No more searches on
     timing; Euronews has answered it for five towns.
+    Run 29: Korçë hotels open the year's foreign bookings in January (S-185, Mar 2025) and two Pogradec operators had foreign-agency bookings
+    closed for 2025 and 2026 by October 2024 (S-184). Data, not a story: INSTAT via Euronews says hotel room occupancy in October 2025 was
+    31.6% nationally, up from 27.7% in October 2024 (https://euronews.al/rritet-ndjeshem-turizmi-ne-tetor-te-huajt-dominojne-akomodimet/);
+    an ABC News headline (late Nov 2026) says foreign tourists fell 12% in October 2026 after protest violence (as reported in search
+    results). Buying time and supplier are still the user's questions.
 60. **Does the staff shortage make inland hotels and guesthouses want ready-made room sets?** (new, run 28; L-048, from S-175): Gjirokastër
     hotels hire pupils and students each season, lose trained staff every year, and some cut capacity. Would a pre-packed set per room
     (sheets, duvet cover, pillowcases, towels in one bundle) save them training time, and would they pay for it? Ask the Gjirokastër
@@ -495,3 +505,14 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     about 1,400 units in a year, the fastest in Albania. Find the developers, agencies or furnishers who hand over furnished flats in Golem
     and Durrës (user's call to 2-3 agencies; e.g. the Durrës agent quoted by Euronews in Mar 2025, Florjan Tahiri, says Italians are the
     main tenants in Volga); 1 search per run on Golem developers' furnished-flat offers.
+62. **Will agency-fed inland hotels sign a winter order for spring delivery?** (new, run 29; L-047, from S-184, S-185): Korçë and Pogradec
+    hotels know their foreign-group year from January, some two seasons ahead. Would they sign in January-March with a deposit for March-April
+    delivery, and who decides (owner or administrator)? Ask Kristiano Koçibelli's hotel and 2 Pogradec hotels working with Manol Gazi or
+    Pandi Tasellari (user's call). No searches.
+63. **Confirm L-029/L-046 with an Albanian case: do guesthouses or small hotels in the Alps or inland towns leave suppliers' bills unpaid?**
+    (new, run 29; from S-179, a Georgian village shop): the only seller-side credit stories are Croatian (S-121) and Georgian (S-179). Ask a
+    Shkodër or Korçë wholesaler which guesthouse accounts pay late (user's call); at most 1 search per run for an Albanian supplier who says so.
+64. **Does a showroom or sample room raise sales enough to justify its rent before a supplier business is proven?** (new, run 29; S-178
+    counter-evidence to L-019): a Lima bed-linen seller's rented office/showroom paid off in month four, but her sales were already S/30,000 in
+    month one. For the kit, a free sample bag in the car does the same job (our inference); keep L-019 unless an Albanian case shows a
+    showroom paying off before sales are proven.
