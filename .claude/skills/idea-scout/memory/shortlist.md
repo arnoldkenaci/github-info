@@ -1,19 +1,18 @@
 # Idea shortlist
 
-Updated: run 61, 2026-12-01 18:59 UTC. Benchmark: **host starter kits, advisor score 54** (researched).
+Updated: run 62, 2026-12-01 21:59 UTC. Benchmark: **host starter kits, advisor score 54** (researched).
 Scores below are rubric quick screens, not advisor scores. **Scored on the same rubric, host kits ≈ 78**
 (learned rule 4). Three open ideas score above that level: cheese moulds and shrink bags (84), berry punnets (83) and
 beekeeping equipment (79). **All three have unverified gaps**, so under rule 15 they beat host kits "on paper" only, until a
 phone check confirms the gap. No idea with a checked gap clears ~78. Crates, excavator bucket teeth and print-finishing consumables tie at 78.
-The top 10 is unchanged from run 60.
+The top 10 is unchanged from run 61.
 
-Run 61 added **no new idea. Low yield (verification)**: the sixth zero-idea run in a row (56-61). Following rules 79 and 80 it ran as a verification run:
-the two oldest freshness checks (I-138 stone tooling and I-139 joinery blades, both rule-63 makers named: Italdiamant and CMT Orange Tools, 69 -> 71 and 65 -> 67),
-rule-63 checks of the last two top-40 rows still on 13 duty points (I-080 and I-240: makers of the 0%-duty half named, none for the dutiable half, unchanged 74),
-and one practice search (company stamps for I-307: no act names a stamp, dropped under rule 76). New rule 81. **Every top-40 row now has its rule-63 check;
-the desk work left is the phone-check scripts below.**
+Run 62 added **no new idea. Low yield (verification)**: the seventh zero-idea run in a row (56-62). Following rules 79-81 it did only
+the two oldest freshness checks (I-140 florist supplies and I-142 milk filter socks): no local seller appeared for either, both unchanged (59 and 73).
+The 75-florist rentech floor, counted in earlier loops but never written into I-140, was added (no score change; new rule 82).
+**The desk work left is still the phone-check scripts below.**
 
-Run 60 (previous run) added no idea; low yield (verification); Packly named for I-082 (75 -> 77).
+Run 61 (previous run) added no idea; low yield (verification); Italdiamant and CMT named for I-138 (69 -> 71) and I-139 (65 -> 67).
 
 ## Top open ideas
 
@@ -34,28 +33,19 @@ Just below the top 10, all other open ideas by score (shortlisted at 50+, `new` 
 
 ## New this run
 
-- **No new idea** (rule 79: no product-noun brainstorm after four zero-idea runs; sixth zero-idea run in a row).
-- **One practice search (rules 76-77), 0 counts:** whether Albanian companies must use a company stamp (vula), to lift I-307 stamp supplies (45, rule 5). The search
-  returned Law 9901/2008 on traders and companies (https://qkb.gov.al/site/wp-content/uploads/2025/09/ENG-ligj-2008-04-14-9901-i-perditesuar.pdf) and the QKB law, but
-  no sentence that requires a stamp; dropped in one line under rule 76, I-307 stays 45.
-- **Rule-56 grep (pre-brainstorm check)** of 40 buyer nouns: ice-cream and gelato shops (I-155 gelato supplies, 59), dry cleaners (86 rentech floor, I-133),
-  driving schools, petrol stations, taxis, mosques and kindergartens are all covered; rentech slugs for locksmiths, key cutting, laundries and groomers still return
-  nothing (as in run 49), so I-186, I-172 and I-267 stay capped at 45.
+- **No new idea** (rules 79 and 81: no product-noun brainstorm and no new maker checks; seventh zero-idea run in a row).
 
 ## Changed this run
 
-- **I-138 diamond saw blades and polishing pads (69 -> 71; freshness + rule 63):** Megateksa still lists only Bosch angle-grinder discs (115-230 mm, 1,359-5,649 ALL)
-  and no Albanian pro stone-tooling dealer was found; Italdiamant S.p.A. (Italy; bridge-saw and CNC blades, resin and metal-bond polishing tools),
-  https://italianstonenetwork.digital.ice.it/azienda/italdiamant-s-p-a. Duty 13 -> 15. Workshop count still missing (demand 7).
-- **I-139 carbide saw blades and router bits (65 -> 67; freshness + rule 63):** Megateksa still sells Bosch/Einhell/KWB blades and Shall bits (269-9,999 ALL); no CMT,
-  Freud or Leitz dealer in Albania found; CMT Orange Tools (Italy), https://www.cmtorangetools.com/eu-en/industrial-saw-blades. Duty 13 -> 15.
-- **I-080 olive-mill consumables (74, unchanged; rule 63):** Mori-TEM and AEB (Italy) named for filter sheets, but filter paper is 0% from any origin; no EU maker of
-  press cloths (the 10% MFN line) was found, so duty stays 13.
-- **I-240 pastry-shop consumables (74, unchanged; rule 63):** Sun-Ka (Sungurlu, Turkey; gold and silver metallised board and cake boards) and Bensus Kağıt named, but
-  cake boards are 0% from any origin; no maker of the 6% MFN piping bags or acetate collars found, so duty stays 13.
-- **New rule 81:** a rule-63 check counts only for the product line that carries the duty; name the maker of the dutiable line or leave the points (see `strategy.md`).
-- Rows still capped at 45 for a missing count: I-267 groomers, I-186 key-cutting shops, I-180 in-room safes, I-302 laser cutters, I-307 stamp makers (no stamp mandate
-  found, run 61), I-124 letterboxes, I-172 laundries.
+- **I-140 florist supplies (59, unchanged; freshness):** Megateksa q=oasis, floral+foam, florist, wreath shows only decorative sponge flowers (999-1,390 ALL)
+  and finished wreaths (520-3,760 ALL), no floral-foam bricks; Albanian and English searches found no foam wholesaler, only a cross-border Ubuy listing.
+  Rentech floor of 75 florists (https://rentechdigital.com/smartscraper/business-report-details/list-of-florists-in-albania) added to demand evidence;
+  demand stays 7 (rule 57 allows at most 6 from a vendor count alone).
+- **I-142 milk filter socks and discs (73, unchanged; freshness):** Megateksa q=milk+filter, milking, filter+sock shows only kitchen strainers (129-249 ALL);
+  two Albanian searches returned only machineseeker.al used dairy-plant listings. Gap still "scarce (unverified)"; phone check of agro/vet shops in Korçë and Fier first.
+- **New rule 82:** at each freshness check, grep `strategy.md` for the row's buyer group in the rentech count lists and write any count into the row (see `strategy.md`).
+- Rows still capped at 45 for a missing count: I-267 groomers, I-186 key-cutting shops, I-180 in-room safes, I-302 laser cutters, I-307 stamp makers,
+  I-124 letterboxes, I-172 laundries.
 
 ## Phone-check scripts (rule 76; first step before any money is spent)
 
@@ -86,6 +76,8 @@ Each script takes one evening of calls. Write the answers into the rows' `local_
    - To Algrafika: "Do you sell lamination film and cutting sticks?" (rule 35: read its menu first). Then ask Lithotech (Greece) whether it serves Albanian print houses.
 
 ## Best candidates for the next deep-research batch
+
+Unchanged in run 62: the three candidates below stand. The freshness checks touched I-142 (bundle 1, unchanged 73) and I-140 florist supplies (59), which is not a deep-dive pick (gap "available", wrap and ribbons on Temu); florists could only join a later "event and funeral decorators" call. It shares no buyers or supplier with host kits. The next real gain is still the bundle-1 phone calls.
 
 Unchanged in run 61: the three candidates below stand. The rule-63 desk checks are now done for every top-40 row (I-080 and I-240 keep 13 duty points only because their dutiable lines have no named maker), so the next real gain is a phone call: bundle 1 (3 dairies, 2 agro/vet shops) first. I-138 stone tooling (71) and I-139 joinery blades (67) gained named Italian makers but share no buyers or supplier with host kits; I-139 could ride the upholstery and furniture-workshop call (I-252, I-324, I-099).
 
