@@ -1,17 +1,17 @@
 # Idea shortlist
 
-Updated: run 55, 2026-12-01 00:59 UTC. Benchmark: **host starter kits, advisor score 54** (researched).
+Updated: run 56, 2026-12-01 03:59 UTC. Benchmark: **host starter kits, advisor score 54** (researched).
 Scores below are rubric quick screens, not advisor scores. **Scored on the same rubric, host kits ≈ 78**
 (learned rule 4). Three open ideas score above that level: cheese moulds and shrink bags (84), berry punnets (83) and
 beekeeping equipment (79). **All three have unverified gaps**, so under rule 15 they beat host kits "on paper" only, until a
 phone check confirms the gap. No idea with a checked gap clears ~78. Crates and excavator bucket teeth tie at 78. The top 10 is unchanged this run.
 
-Run 55 added **1 idea, shortlisted**: I-375 ELT coursebooks from a publisher with no Albanian agent (Express Publishing, MM Publications) for private language
-schools and private schools (64). **Low yield (verification)**: far below the 8-12 target. A ~130-noun backlog grep and a ~100-slug rentech loop gave only covered
-groups (bakeries, bars, supermarkets, tattoo shops, spas, driving schools); the one thin group with a count (language schools, 72) gave the idea. Freshness checks
-of I-120 and I-121 changed no score. New rule 75.
+Run 56 added **no idea. Low yield**: no candidate reached screening, so none reached 50+. Every candidate died on the backlog grep (rule 52),
+on Megateksa, on a buyer count under ~50 (rule 18) or on a framework law that names no product (rules 53 and 66). The run did verification instead:
+freshness checks of I-122 and I-123, a rule-63 bag-maker lead for I-064, and rule-57 counts for I-100, I-252, I-324 and I-189. No score changed. New rule 76.
+**The desk backlog looks mined out:** runs 52-56 added 3 ideas in 5 runs, and none beat ~78. The next real gain is a phone check of the top 3 bundles (rule 15), not another desk run.
 
-Run 54 (previous run) added no idea (low yield): every candidate died before screening; verification lifted I-164 harnesses 58 -> 60.
+Run 55 (previous run) added 1 idea, shortlisted: I-375 ELT coursebooks (64); low yield (verification).
 
 ## Top open ideas
 
@@ -32,33 +32,43 @@ Just below the top 10, all other open ideas by score (shortlisted at 50+, `new` 
 
 ## New this run
 
-- **I-375 English (ELT) coursebooks and workbooks for private language schools and private schools (64, shortlisted).** Buyers: 72 language schools and 342 schools
-  (rentechdigital floors), re-ordering every September per student once a series is adopted. Books are 0% duty from any origin (4901.99, WITS). The big publishers are
-  taken: Educational Centre Albania is the official Cambridge partner and also carries Oxford, Pearson and Scholastic; Littera distributes Sterling English; Adrion sells
-  English books retail. No Albanian agent was found for Express Publishing or MM Publications, so the gap is "available" (6), not closed (rule 34 applies only to the
-  agent's brands). Weak points: schools rarely switch series (buyers 12), photocopied books and free digital editions compete (Temu-proof 7), and the order season
-  (June-September) overlaps the host-kit summer peak instead of filling winter.
-- Dropped before screening: **picture-framing mouldings and framing supplies** (Megateksa sells gold and silver 3 m wooden mouldings; no count of framing shops found in
-  an Albanian or English search or a rentech slug; rules 14 and 51); **campground supplies** (rentech 47 campgrounds; service points and hook-up pedestals are bought once
-  per site; rules 18 and 42); **real-estate agency supplies** (QKB H1 2026: real-estate registrations +35.8%, but key cabinets and lockboxes are on Megateksa, run 37);
-  **POS paper rolls for the 31 Dec 2026 POS/POI deadline** (terminals and rolls come through banks; rule 60, run 54 drop; ~143,000 businesses against ~32,000 terminals
-  per fiscal-requirements.com is noted as context only).
-- Turkish Ministry of Trade 'Arnavutluk tarım matris 2025 aralık' (potential agri-food products) lists only food, drink and tobacco lines (biscuits, pet food,
-  beer, chocolate, poultry meat, cheese): food paperwork (regulation 0) and container-scale importers; no screenable idea.
+- **No new idea.** Dropped before screening (one line each):
+  - **Hot-tub (spa) filter cartridges and covers for hotels:** Booking's /hot-tub/ facet page lists roughly 81, 48, 37, 28, 27 and 5 "hotels with hot tubs"
+    for the main cities (about 226 in all; the city split was parsed from a stripped page and is unverified), https://www.booking.com/hot-tub/country/al.html.
+    Many are in-room whirlpool baths that use no filters, and Megateksa sells consumer Bestway Lay-Z-Spa and Intex hot tubs (rules 21, 30 and 39; context for I-132).
+  - **PU/PVC artificial leather by the roll** for upholsterers and car-interior trimmers: folded into I-100 upholstery fabrics (rule 52). Megateksa lists only a
+    finished bar chair in artificial leather.
+  - **Concrete block, paver and kerb plant supplies** (block-machine moulds, iron-oxide pigments): D&B lists only 24 cement and concrete-product makers,
+    including cement and ready-mix plants (rule 18; I-214 and I-256 already serve ready-mix), https://www.dnb.com/business-directory/company-information.cement_and_concrete_product_manufacturing.al.html.
+  - **Agritourism supplies:** only 25 certified agritourism businesses and 31 in pre-certification (national strategy, Jan 2024; rule 18),
+    https://telegrafi.com/strategjia-e-qeverise-shqiptare-per-zhvillimin-e-agroturizmit-synohet-rritja-e-certifikimeve-dhe-e-cilesise/.
+  - **Building-administrator supplies under Law 55/2025 on co-ownership:** the law sets duties (register, financial plan, maintenance), not products, and no
+    count of registered administrators is published (rules 53 and 66), https://alfapress.al/english/ekonomi/rregullat-per-cdo-banor-hyn-ne-fuqi-ligji-per-bashkepronesine-ne-pallate-i167654.
+  - **School phone lockers or pouches:** the Sept 2025 instruction bans phones in school but phones are handed to the director; no product form, and public
+    schools buy by tender (rules 12 and 32), https://periskopi.com/en/2025/9/albania-instruction-prohibits-phones-students-teachers-force.
+  - **Food-operator items under Law 61/2026 on official controls:** a control framework with no named device (rule 66), https://leap.unep.org/en/countries/al/national-legislation/law-no-612026-dated-june-30-2026-official-controls-and-other.
+  - **Fryer-oil filter paper and powder for restaurants**, pizza peels and similar restaurant smallwares: no evidence that Albanian kitchens filter fryer oil (rule 21 would hold demand at 3; rule 39).
+- A ~95-slug rentech loop returned new floors only for groups already in the backlog: furniture manufacturers 58, auto repair shops 350, tailors 66,
+  mattress stores 72, art galleries 82, dentists 193, hospitals 177, laboratories 63, warehouses 93, restaurants 1,585, cafés 384, car washes 155, boutiques 75.
 
 ## Changed this run
 
-- **Freshness check** of the 2 oldest open ideas: I-120 snow chains: Megateksa now lists steel chains too (MEFAtech 12 mm size 50, 2,659 ALL; 4x4 chains 9,099 ALL)
-  besides textile and PVC chains; Würth Albania has none; gap stays "available", unchanged 66. I-121 logo courier mailers: Megateksa still has no mailer bags and an
-  Albanian search found no local mailer printer; unchanged 73.
-- **Watch for the grower bundle (rule 10):** Alfapress (2026, https://alfapress.al/english/ekonomi/shtohet-varesia-nga-produktet-e-huaja-ushqimore-rriten-me-16-importet-ne-i195113) reports fruit and vegetable imports rising while local growers lose ground to cheaper subsidised
-  imports, and total food imports +16.1% in January-April 2026. No score changed (no grower-count drop yet), but ask about volumes in the Fier grower call.
-- **New rule 75:** for branded goods sold through publisher or brand agents, read the brand's own distributor or agent page before the competition searches and screen a
-  brand with no named Albanian agent.
-- Rows still capped at 45 for a missing count: I-267 groomers, I-186 key-cutting shops, I-180 in-room safes, I-302 laser cutters, I-307 stamp makers, I-116 ornamental
-  nurseries, I-124 letterboxes, I-172 laundries (cybo.com and goafricaonline.com are blocked to curl; rentech has no slug for these groups).
+- **Freshness check** of the 2 oldest open ideas: I-122 logo hotel amenities: Megateksa now shows hotel slippers (100-149 ALL), a Vortice hotel dryer and
+  hotel-mode TVs, but still no hotel minis; no local amenity printer found; unchanged 64. I-123 sausage casings: still no seller on Megateksa or in an Albanian
+  search; a Belgian casing maker's EEN profile sought distributors until June 2026 (rule-63 lead, https://een.ec.europa.eu/node/41013); duty stays 4; unchanged 58.
+- **Rule 63, I-064 (84):** bag-maker leads named: Ak Sedef Plastik (Kocaeli, vacuum shrink bags for dairy; TİM delegation PDF seen only as a snippet) and Sesa Plastik
+  (Izmir, dairy packaging, shrink bags not named). Both unverified, so the bag half keeps 13 points; score unchanged.
+- **Rule 57 counts:** rentech floors added to I-100, I-252 and I-324 (58 furniture manufacturers, in line with InfobelPRO's 49) and to I-189 (350 auto repair shops).
+  No score changed: vendor counts alone give at most 6 demand points (rule 37).
+- **New rule 76:** framework laws are not idea sources unless their text names a product; after two low-yield runs in a row, switch the run to verification and phone-check scripts.
+- Rows still capped at 45 for a missing count: I-267 groomers (a goafricaonline grooming page shows 0 listings; search found none), I-186 key-cutting shops, I-180 in-room safes,
+  I-302 laser cutters, I-307 stamp makers, I-116 ornamental nurseries, I-124 letterboxes, I-172 laundries (D&B has no Albanian laundry page).
 
 ## Best candidates for the next deep-research batch
+
+Unchanged in run 56: no new idea, and no score changed, so the three candidates below stand. Since the desk backlog looks mined out, the most useful next step
+is the first phone call of bundle 1 (3 dairies and 2 agro/vet shops: where do you buy moulds, shrink bags and filters?), plus one email to Ak Sedef Plastik for
+shrink-bag sizes, MOQ and price. A phone check is the only way left to turn an "on paper" score above ~78 into one that beats host kits.
 
 Unchanged in run 55: the three candidates below stand. I-375 ELT coursebooks (64) is not a deep-dive pick: it needs a publisher agreement and a school adoption cycle,
 and its season overlaps the host-kit summer peak. It shares no buyers or supplier with host kits. Cheap test: ask 3 Tirana language schools which series they use, who
