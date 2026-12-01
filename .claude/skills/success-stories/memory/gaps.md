@@ -149,6 +149,10 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
    Run 15: one English search gave only brand, Faire, eBay and marketplace pages; PETKIT's Canadian Trustpilot page summarises
    mostly unhappy consumers and poor customer service, which a dealer would have to absorb (consumer reviews, not dealers;
    not logged). L-044 (low): fragile devices risk courier breakage. Next: ask PETKIT's dealer team (user's email), no searches.
+   Run 30: first story of a small importer winning a foreign brand's local representation: a Peruvian founder waited three days at
+   MuscleTech's Toronto office and won Peru with USD 5,000, then sold from a gym bag, door to door to gyms, with his flat as the warehouse
+   (S-187). It suggests a direct, in-person approach to the brand and selling through the trade (vets, pet shops) first; still no pet-tech
+   dealer account.
 10. **Confirm low-confidence lessons**: L-007 (run 13: n=3 but still no seller's own numbers; S-086 is market comment),
     L-015 (conflicting), L-024, L-039, L-041 (run 13: one Turkish-supplier and one copycat search gave only listings and
     US forum anecdotes).
@@ -258,6 +262,11 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     recovery stories (S-181, a Lima T-shirt seller bankrupt on rent at 19; S-182's first shoe business, no reason given), logged as mixed and
     success. Successes rose by 5 for the first time since run 25. Failure-hunting on the indexed web stays at its limit (rule 54): the user's
     calls remain the way to fill this.
+    Run 30: 49 / 23 / 121. No outright failure for the third run running; 4 failure-aimed searches (Infomercado import-failure wording,
+    Georgian credit/closure, Latin American 'cerró ... deudas', Colombian COD refusals) gave two failures inside recovery stories with stated
+    reasons (S-186 two pre-sold containers lost; S-189 closed at five months on late payers and no capital), logged mixed. Open-web COD-refusal
+    queries in Spanish return dropshipping-coach blogs (rule 3 holds in Spanish too). Rule 64 moves failure searches to named-founder failure
+    words inside Infomercado's archive and stops Georgian failure searches.
 21. **Local towel maker as a fallback supplier** (new, run 7): Florjan-V (Viktor Marku) held about a quarter of
     Albania's towel market in 2006 (S-049, USAID). Does it or another Albanian/Kosovar towel maker still produce, at
     what price and minimum? A local maker could cover emergencies (L-003) and avoid the EUR.1 question for towels
@@ -501,6 +510,9 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     hotels hire pupils and students each season, lose trained staff every year, and some cut capacity. Would a pre-packed set per room
     (sheets, duvet cover, pillowcases, towels in one bundle) save them training time, and would they pay for it? Ask the Gjirokastër
     Hoteliers' Association (Gentian Bineri) and 2-3 members (user's call); at most 1 search per run for an owner who says so.
+    Run 30: S-193 (Gjirokastër, Mar 2025): a family tourism business covers about half its staff with family members, a shortage that grows
+    every year. Family-run places do the room work themselves, so a ready set per room saves them time; whether they pay for it stays a
+    user's-call question.
 61. **Who fits out Golem's new holiday flats?** (new, run 28; L-036): AirDNA via Euronews (11 Jun 2026) says Golem listings grew 34% to
     about 1,400 units in a year, the fastest in Albania. Find the developers, agencies or furnishers who hand over furnished flats in Golem
     and Durrës (user's call to 2-3 agencies; e.g. the Durrës agent quoted by Euronews in Mar 2025, Florjan Tahiri, says Italians are the
@@ -509,6 +521,8 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     hotels know their foreign-group year from January, some two seasons ahead. Would they sign in January-March with a deposit for March-April
     delivery, and who decides (owner or administrator)? Ask Kristiano Koçibelli's hotel and 2 Pogradec hotels working with Manol Gazi or
     Pandi Tasellari (user's call). No searches.
+    Run 30: a risk to the timing: a blocked Pogradec-Librazhd road emptied southeast guesthouses for two weeks in Feb-Mar 2026 and put
+    agency bookings at risk (S-192). Ask the same hotels whether spring deliveries were delayed and when the road is usually passable (gap 66).
 63. **Confirm L-029/L-046 with an Albanian case: do guesthouses or small hotels in the Alps or inland towns leave suppliers' bills unpaid?**
     (new, run 29; from S-179, a Georgian village shop): the only seller-side credit stories are Croatian (S-121) and Georgian (S-179). Ask a
     Shkodër or Korçë wholesaler which guesthouse accounts pay late (user's call); at most 1 search per run for an Albanian supplier who says so.
@@ -516,3 +530,11 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     counter-evidence to L-019): a Lima bed-linen seller's rented office/showroom paid off in month four, but her sales were already S/30,000 in
     month one. For the kit, a free sample bag in the car does the same job (our inference); keep L-019 unless an Albanian case shows a
     showroom paying off before sales are proven.
+65. **Confirm L-053 (do not depend on one or two big B2B buyers)** (new, run 30; S-187, one self-reported podcast retelling): find a second
+    small supplier that collapsed when one or two key buyers left or switched to a cheaper source, ideally a supplier to hotels or managers.
+    At most 1 search per run (Infomercado or Forbes Srbija founder pages with 'pocos clientes' / 'jedan kupac'); ask Albanian wholesalers
+    which hotel accounts they lost and why (user's call).
+66. **How exposed are inland deliveries to road closures?** (new, run 30; S-192, L-050): the Pogradec-Librazhd road blockage in Feb-Mar 2026
+    emptied Korçë and Pogradec guesthouses for two weeks. Which inland towns (Korçë, Pogradec, Përmet, Gjirokastër, Theth) depend on one road,
+    when are closures or works usual, and does that change the delivery window for spring kits? Data question: 1 search per run on
+    Euronews/ABC road-closure reports, then the user's calls.
