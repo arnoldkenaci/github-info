@@ -93,6 +93,10 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
    Run 21: the gap-1 search (Albanian/Kosovo online shop importing from Turkey that closed, Albanian wording) returned Monitor
    market pieces only (Turkey the main supplier for small Tirana retailers; one shop moved online-only to cut costs, unnamed, as
    reported in search results). 0 failures for the sixth run.
+   Run 31: the first outright Balkan B2B failure in many runs came from Croatia, not Albania: a Šibenik fishing/diving wholesaler that
+   supplied 70+ shops closed after 25 years of inspection trouble (S-197), and a small Zagreb firm was liquidated over late-fiscalized
+   invoices (S-199); both are anonymous testimonies collected by the lobby Glas Poduzetnika (2020). Still no Albanian/Kosovo online,
+   importer or B2B closure; it stays with the user's accountant and couriers (rule 45).
 2. **Selling supplies to hosts and property managers in Europe/Balkans.** Partly answered: L-004, L-006, L-017 (US only).
    Missing: what price premium hosts accepted over cheap retail; how sellers found hosts (Facebook groups? cleaners?
    managers?); a Balkan example. Run 3: first European buyer evidence (S-027, France: conciergerie owns hotel linen
@@ -113,6 +117,9 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
    Fibre2Fashion listing). EUR.1, freight and holiday shutdowns still unanswered. Still only S-004 (US); Loomed NOLA (US, Istanbul
    savings bought first wholesale shipment) was found but its page is dead (404), so not logged. Try Turkish-language
    queries (e.g. "küçük alıcı" "ilk sipariş" havlu toptan deneyim) and Etsy/Faire Turkish-towel sellers' interviews.
+   Run 31: a Turkish-language search for small hotel-textile wholesalers selling to Albania/Kosovo returned Turkish trade-ministry
+   market reports and the Florjan-V USAID story again (S-049); an open-web Spanish search for hotel-linen distributors returned Mexican
+   maker directories only. Turkish import practice stays unanswered by web search; ask the first Turkish supplier directly.
 4. **Real COD experiences in Albania/Balkans**: refusal rates, courier payouts. Only S-005 (Pakistan, L-007 low).
    Run 13: Morocco market comment (S-086): non-food COD returns can reach 30-40%, phone-confirmation teams, cash takes days
    to reach the seller. A Serbian COD query returned only consumer-rule news. Still no Balkan seller's own refusal rate.
@@ -267,6 +274,10 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     reasons (S-186 two pre-sold containers lost; S-189 closed at five months on late payers and no capital), logged mixed. Open-web COD-refusal
     queries in Spanish return dropshipping-coach blogs (rule 3 holds in Spanish too). Rule 64 moves failure searches to named-founder failure
     words inside Infomercado's archive and stops Georgian failure searches.
+    Run 31: 52 / 25 / 127. First outright failures since run 27: S-197 (Šibenik wholesaler, inspections) and S-199 (Zagreb firm
+    liquidated over a fine), both anonymous testimonies from one 2020 Glas Poduzetnika series found through a Serbian/Croatian
+    'lost main buyer' search; Latin American failure searches again gave only failures inside recovery stories (S-194, S-201, S-204).
+    Mixed stories still dominate (62%). Rule 65: read the rest of the Glas Poduzetnika series (Total Croatia News, ~12+ parts) once.
 21. **Local towel maker as a fallback supplier** (new, run 7): Florjan-V (Viktor Marku) held about a quarter of
     Albania's towel market in 2006 (S-049, USAID). Does it or another Albanian/Kosovar towel maker still produce, at
     what price and minimum? A local maker could cover emergencies (L-003) and avoid the EUR.1 question for towels
@@ -534,7 +545,21 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     small supplier that collapsed when one or two key buyers left or switched to a cheaper source, ideally a supplier to hotels or managers.
     At most 1 search per run (Infomercado or Forbes Srbija founder pages with 'pocos clientes' / 'jedan kupac'); ask Albanian wholesalers
     which hotel accounts they lost and why (user's call).
+    Run 31: 2 searches gave no second case. Infomercado's 'pocos clientes / quebró' wording returned Campo Grande (S-189, late payers) and
+    Mily Spa (wholesaler bankrupt, no cause); a Serbian 'izgubila glavnog kupca' search returned only a consultant's piece on biznis.rs (rule 3).
+    Keep at 1 search per run, worded on hotel or shop suppliers ('dobavljač hotela', 'proveedor de hoteles perdió su cliente').
 66. **How exposed are inland deliveries to road closures?** (new, run 30; S-192, L-050): the Pogradec-Librazhd road blockage in Feb-Mar 2026
     emptied Korçë and Pogradec guesthouses for two weeks. Which inland towns (Korçë, Pogradec, Përmet, Gjirokastër, Theth) depend on one road,
     when are closures or works usual, and does that change the delivery window for spring kits? Data question: 1 search per run on
     Euronews/ABC road-closure reports, then the user's calls.
+    Run 31 (data, Euronews): the Theth-Ndërlysaj road was blocked in three places by rockfalls on 3 Nov 2023 (cleared within the night)
+    and blocked again by floods on 13 Nov 2026, with the Shëu stream bridge damaged; on 27 Feb 2026 Korçë residents petitioned that the
+    Pogradec-Librazhd blockage cancelled many hotel bookings in the southeast and raised transport and goods prices; a Cusco hotel reports
+    strikes and protests as a cause of low seasons (S-202). Partly answered: autumn rain closes the Alps road; the southeast depends on the
+    Librazhd road with a long detour via Leskovik-Përmet. Next: the user's calls (ask Theth and Korçë buyers when deliveries usually fail);
+    no more searches unless a new closure is reported.
+67. **Confirm L-054 for Albania: which inspections do small importers and sellers actually get, and what gets stock sealed or fined?**
+    (new, run 31; S-197, S-199, S-200 are anonymous Croatian testimonies from one lobby): find an Albanian or Kosovo small seller who was
+    fined or had goods held over labels, fiscal invoices or product class (customs, tax office or the market-surveillance inspectorate),
+    or ask the user's accountant and customs broker which checks are common for textile importers. At most 1 search per run (Albanian
+    'gjobë' + 'etiketë' / 'kupon tatimor' + 'dyqan' with a named owner).
