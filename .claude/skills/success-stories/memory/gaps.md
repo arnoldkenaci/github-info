@@ -18,6 +18,8 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
 
 - ~~Gap 57: is REL carrying the playbook alone?~~: closed in run 27; Euronews Albania gave 4 relevance-4 stories (S-169-S-172).
 
+- ~~Gap 65: confirm L-053 (do not depend on one or two big B2B buyers)~~: closed in run 32; L-053 now medium with S-187, S-205, S-206
+  (three self-reported cases, three countries). Still worth asking Albanian wholesalers which hotel accounts they lost and why (user's call).
 ## Open
 1. **Failures in Albania/Kosovo/Balkans** (top priority; rules 11, 13). First Balkan failure found in run 3: S-024
    (Serbian hardware shop, anonymous Reddit post retold by Kurir Biznis; anecdote). Still none from Albania or Kosovo,
@@ -97,6 +99,8 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
    supplied 70+ shops closed after 25 years of inspection trouble (S-197), and a small Zagreb firm was liquidated over late-fiscalized
    invoices (S-199); both are anonymous testimonies collected by the lobby Glas Poduzetnika (2020). Still no Albanian/Kosovo online,
    importer or B2B closure; it stays with the user's accountant and couriers (rule 45).
+   Run 32: no Balkan closure; the rest of the Glas Poduzetnika series (parts 2-9, 12, 13) gave only fines and one month-long sealing
+   (S-207, S-208), no closure. The only outright-failure lead (AmourLinen's marketplace loss, S-205) is Lithuanian and mixed.
 2. **Selling supplies to hosts and property managers in Europe/Balkans.** Partly answered: L-004, L-006, L-017 (US only).
    Missing: what price premium hosts accepted over cheap retail; how sellers found hosts (Facebook groups? cleaners?
    managers?); a Balkan example. Run 3: first European buyer evidence (S-027, France: conciergerie owns hotel linen
@@ -278,6 +282,10 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     liquidated over a fine), both anonymous testimonies from one 2020 Glas Poduzetnika series found through a Serbian/Croatian
     'lost main buyer' search; Latin American failure searches again gave only failures inside recovery stories (S-194, S-201, S-204).
     Mixed stories still dominate (62%). Rule 65: read the rest of the Glas Poduzetnika series (Total Croatia News, ~12+ parts) once.
+    Run 32: 55 / 25 / 132. No outright failure (0 from 5 failure-aimed searches: TCN series, Infomercado 'perdí', Romanian 'am închis',
+    Ecuador/Colombia linen closures, 'lost biggest hotel client'); two counterparty-failure stories sit inside recovery stories (S-205
+    marketplaces went bankrupt, S-206 IKEA left), both with stated causes, so they count toward failure lessons (rule 64(h)). Mixed
+    stories are 62% of 212. Known limit; rule 66 changes the failure wording to counterparty and channel failures.
 21. **Local towel maker as a fallback supplier** (new, run 7): Florjan-V (Viktor Marku) held about a quarter of
     Albania's towel market in 2006 (S-049, USAID). Does it or another Albanian/Kosovar towel maker still produce, at
     what price and minimum? A local maker could cover emergencies (L-003) and avoid the EUR.1 question for towels
@@ -541,13 +549,6 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     counter-evidence to L-019): a Lima bed-linen seller's rented office/showroom paid off in month four, but her sales were already S/30,000 in
     month one. For the kit, a free sample bag in the car does the same job (our inference); keep L-019 unless an Albanian case shows a
     showroom paying off before sales are proven.
-65. **Confirm L-053 (do not depend on one or two big B2B buyers)** (new, run 30; S-187, one self-reported podcast retelling): find a second
-    small supplier that collapsed when one or two key buyers left or switched to a cheaper source, ideally a supplier to hotels or managers.
-    At most 1 search per run (Infomercado or Forbes Srbija founder pages with 'pocos clientes' / 'jedan kupac'); ask Albanian wholesalers
-    which hotel accounts they lost and why (user's call).
-    Run 31: 2 searches gave no second case. Infomercado's 'pocos clientes / quebró' wording returned Campo Grande (S-189, late payers) and
-    Mily Spa (wholesaler bankrupt, no cause); a Serbian 'izgubila glavnog kupca' search returned only a consultant's piece on biznis.rs (rule 3).
-    Keep at 1 search per run, worded on hotel or shop suppliers ('dobavljač hotela', 'proveedor de hoteles perdió su cliente').
 66. **How exposed are inland deliveries to road closures?** (new, run 30; S-192, L-050): the Pogradec-Librazhd road blockage in Feb-Mar 2026
     emptied Korçë and Pogradec guesthouses for two weeks. Which inland towns (Korçë, Pogradec, Përmet, Gjirokastër, Theth) depend on one road,
     when are closures or works usual, and does that change the delivery window for spring kits? Data question: 1 search per run on
@@ -563,3 +564,17 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     fined or had goods held over labels, fiscal invoices or product class (customs, tax office or the market-surveillance inspectorate),
     or ask the user's accountant and customs broker which checks are common for textile importers. At most 1 search per run (Albanian
     'gjobë' + 'etiketë' / 'kupon tatimor' + 'dyqan' with a named owner).
+    Run 32 (search results only, not stories): Albanian inspectors fined a business 50,000 lek for labelling in breach of the law and
+    sent unsafe imported goods back (shqiptarja.com, as reported in search results); a Kosovo commercial-court record (DH 1 KPPP 139/24,
+    komerciale.gjyqesori-rks.org, Cloudflare-blocked) upheld a fine on a seller of goods without an official-language label, rejecting the
+    argument that each item could not be labelled (as reported in search results); Albania's 2024 market-surveillance law names the
+    ISHMT as the inspectorate for consumer products (infrastruktura.gov.al). Labels are checked in both countries; no named small importer
+    found. Searching stops here: the question goes to the user's accountant and customs broker (rule 65(b)).
+68. **Could a buyer or channel fail while holding the kit seller's money?** (new, run 32; S-205, L-053, L-043): a Lithuanian linen brand
+    lost over EUR 30,000 when two marketplaces went bankrupt. In Albania the equivalent risks are a courier holding COD cash or a manager
+    who closes with an unpaid balance. Has any Albanian courier or marketplace delayed or lost sellers' COD money (gap 37)? User's call
+    to couriers and other sellers; at most 1 search per run on an Albanian courier payout dispute.
+69. **What does Albania's building-consent rule look like for short-term flats?** (new, run 32; S-211, L-050, L-035): Croatia's new law
+    needs two-thirds of a building's owners to consent and bars firms from opening apartments in buildings, which pushed hosts to sell or
+    go long-term. Does the Albanian draft tourism law (gap 52) or any Tirana/Durrës building rule add consent or registration steps that
+    could shrink the single-flat segment? Data question: 1 search per run on the draft law's status, then the user's accountant.
