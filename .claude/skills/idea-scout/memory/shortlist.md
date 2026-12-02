@@ -1,21 +1,20 @@
 # Idea shortlist
 
-Updated: run 67, 2026-12-02 12:59 UTC. Benchmark: **host starter kits, advisor score 54** (researched).
+Updated: run 68, 2026-12-02 18:58 UTC. Benchmark: **host starter kits, advisor score 54** (researched).
 Scores below are rubric quick screens, not advisor scores. **Scored on the same rubric, host kits ≈ 78**
 (learned rule 4). Three open ideas score above that level: cheese moulds and shrink bags (84), berry punnets (83) and
 beekeeping equipment (79). **All three have unverified gaps**, so under rule 15 they beat host kits "on paper" only, until a
 phone check confirms the gap. No idea with a checked gap clears ~78. Crates, excavator bucket teeth and print-finishing consumables tie at 78.
-The top 10 is unchanged from run 66.
+The top 10 is unchanged from run 67.
 
-Run 67 added **2 ideas from a first HS6 Comtrade screen** (rule 86c). The one-call period=2025 test still returns 0 rows, so the HS4 screen was not
-repeated. Instead the Comtrade HS reference list gave the 812 real HS6 subheadings of the repeat-consumable chapters (39, 40, 48, 56, 59, 63, 73, 82, 83, 96),
-pulled in 12 batched calls (150 codes each, 2023 and 2024, no quota error). 64 subheadings worth USD 0.3-40M grew 35%+; most already sit in backlog HS6 or HS4
-rows, or are industrial (resins, casing tubes, rail track parts, testliner) or Temu/B2C (lighters). Two survivors were screened: **I-377 truck, trailer and bus
-leaf springs (67, shortlisted;** 7320.10 x3.0 to USD 0.35M, Turkey 54% of it, a side line to the truck-parts bundle) and **I-378 barber razor blades (49, `new`;**
-8212.20 x2.0, 330 barbers, but Temu-proof 2 caps it under rules 58 and 83). Neither beats host kits. Freshness checks (I-152 headsets, I-153 event tents)
-changed no score.
+Run 68 added **no idea (low yield)**. The one-call period=2025 Comtrade test still returns 0 rows. A second HS6 screen (rule 87) took the next consumable
+chapters (34, 35, 38, 44, 54, 55, 58, 60, 68, 70, 76 and the 91 "parts" subheadings of 84: 968 codes; then 32, 37, 69, 74 and 37 "parts" subheadings of 85:
+225 codes) in 18 batched calls (two 429/403 errors, retried after 12-20 s pauses). 66 subheadings worth USD 0.3-40M grew 35%+; 21 already sit in backlog HS6 or
+HS4 rows. Partner-split calls showed the most promising growth was one buyer or Chinese: activated carbon 3802.10 (x2.4, Italy 94%) is the Tirana water utility's
+"Blerje Karbon Aktiv" tender (56.85M ALL, rule 12/17); knitted pile fabric 6001.92 (USD 16.2M), tempered vehicle glass 7007.11 and ceramic packing jars
+6909.90 are 89-100% Chinese (rule 3). Freshness checks (I-154 vet disposables, I-157 site toilets) changed no score.
 
-Run 66 (previous run): no idea (low yield, verification); the 2023-24 HS4 Comtrade list is mined out.
+Run 67 (previous run): 2 ideas from the first HS6 Comtrade screen (I-377 leaf springs 67, I-378 barber blades 49).
 
 ## Top open ideas
 
@@ -36,26 +35,26 @@ Just below the top 10, all other open ideas by score (shortlisted at 50+, `new` 
 
 ## New this run
 
-- **I-377 truck, trailer and bus leaf springs and spring-eye bushes/U-bolts (67, shortlisted):** Comtrade 7320.10 USD 0.12M -> 0.35M (2023-24), 54% from
-  Turkey (69 t); 15,651 trucks, 2,013 trailers, 58 bus firms; 15% MFN, 0% with EUR.1 from a named Turkish maker (Olgun Çelik). Gap scarce (unverified): no hit on
-  Megateksa or Würth, no truck-parts shop online, DAF/TRP all-makes range assumed. Small market (about USD 350k a year): add it to the truck-parts phone call
-  with I-342, I-351 and I-353, not a stand-alone niche.
-- **I-378 professional barber razor blades, Turkish Derby double-edge and half blades in bulk cartons (49, `new`):** 8212.20 USD 0.39M -> 0.76M, but mostly Gillette
-  consumer cartridges from Poland; Turkey only USD 13k. 330 barber shops (rentech floor); Megateksa has consumer razors only. Raw 77, capped at 49 (Temu-proof 2,
-  rules 58 and 83). Rides with I-031 and I-231 if barbers say they buy cartons from a stockist.
-- Dropped from the HS6 screen without a row (one line each, rules 17, 22, 41, 42, 43, 1, 56): CMC 3912.31, PET resin 3907.61, amino resins 3909.31, polysulphides
-  3911.90 (industrial raw materials); rail track parts 7302.40/90 (state utility); oil-well casing 7304.29 (industrial); testliner 4805.24 (box makers' raw
-  material); gas cylinders 7311.00 (dropped run 66); slide fasteners 9607.11 (fason supplies, rule 43); lighters 9613.80 (Temu, B2C); cotton blankets 6301.30 (hotel
-  textile rows I-291 and host kits cover it); gum-coated and rubberised fabrics 5901.90/5906.91, cellular and other rubber 4008.19/29 (industrial; print bundle
-  under rule 41); steel flexible tubing 8307.10, hand tools 8205.59 and nuts 7318.16 (Megateksa and Würth, rule 50).
+- None (low yield). Dropped from the run-68 HS6 screen without a row (one line each): herbicides 3808.93 x598 and fungicides 3808.92, rodenticides 3808.99
+  (plant-protection and biocide registration, rule 24); activated carbon 3802.10 (Italy 94%, but the growth is one public buyer: UKT Tirana's 2024 "Blerje Karbon
+  Aktiv" tender, 56.85M ALL, rules 12 and 17; Megateksa sells household carbon water filters only); rolling-mill parts 8455.90 x24, unwrought aluminium 7601.10,
+  densified wood 4413.00, tropical sawn wood 4407.29, other sawn wood 4407.99, thin plywood 4412.31, tinted cast glass 7003.12, transformer parts 8504.90 and
+  industrial-furnace parts 8514.90 (industrial raw materials or one big buyer, rule 17); woven staple-fibre fabrics 5512-5516, lace 5804.29 and knitted pile
+  fabric 6001.92 (fason supplies or 97% Chinese, rules 3 and 43); natural stone 6802.21/99, concrete articles 6810.91/99, plasterboard 6809.19, ceramic bricks and
+  floor blocks 6904.10/90, paints 3209.90 (local makers or Knauf, rules 22-23); excavator buckets and grabs 8431.41 (rules 41 and 61); car polish 3405.30 (I-016
+  rejected); soap 3401.20 (cosmetics paperwork); milk albumin 3502.20 (food); wooden kitchenware 4419.90 (Temu, rule 1); ceramic packing jars 6909.90 (100%
+  Chinese, USD 63/kg so not a packaging jar); copper sanitary ware 7418.20 and fittings 7412.20 (Megateksa, rule 50); aerials 8529.10 (Temu); machinery parts
+  n.e.s. 8487.90 and tool holders 8466.10 (generic; tool holders copied to I-139); photographic chemicals 3707.90 (shrinking photo-lab use).
 
 ## Changed this run
 
-- **I-152 call-centre headsets (66, unchanged; freshness):** Megateksa (headset, usb+headset, kufje me mikrofon) sells only a consumer Unico USB gaming headset
-  (2,699 ALL, rule 30 context); Veracomp stays the Jabra channel. Phone check pending.
-- **I-153 event marquees (63, unchanged; freshness):** Megateksa with retail and Albanian words (pagoda, event tent, party tent, tende eventesh) shows no tents; an
-  Albanian hire search found only the Tirana events-enterprise tent tender. The 78 event planners logged in run 43 were copied in (rule 82), but demand stays at 5
-  under rule 10 (marriages falling).
+- **I-154 small-animal vet clinic disposables (64, unchanged; freshness):** Megateksa (syringe, veterinary, iv set, exam gloves, bandage, e-collar) shows only
+  cake syringes, pet diets and consumer plasters; an Albanian search found no national vet-clinic count (only Vet Hospital Tirana, ~100 clients a day) and rentech
+  has no vet slug. Registered vet distributors keep the gap available. Phone check: 3 Tirana pet clinics.
+- **I-157 portable site toilets (59, unchanged; freshness):** Megateksa lists only a consumer 10 L camping toilet (13,999 ALL, rule 30 context); an Albanian
+  rental search again found no provider, so rule 21 holds demand at 3.
+- Evidence only (no score change): I-227 auto glass (7007.11 x3.3 to USD 0.44M, but China 89%), I-139 CNC tooling (8466.10 +49% to USD 1.09M), I-100 upholstery
+  fabric (6001.92 +40% to USD 16.2M, but China 97%).
 - Rule-83 grep: no shortlisted row has Temu-proof 2 or less.
 - Rows still capped at 45 for a missing count: I-267 groomers, I-186 key-cutting shops, I-180 in-room safes, I-302 laser cutters, I-307 stamp makers,
   I-124 letterboxes, I-172 laundries.
@@ -89,6 +88,10 @@ Each script takes one evening of calls. Write the answers into the rows' `local_
    - To Algrafika: "Do you sell lamination film and cutting sticks?" (rule 35: read its menu first). Then ask Lithotech (Greece) whether it serves Albanian print houses.
 
 ## Best candidates for the next deep-research batch
+
+Unchanged in run 68: the three candidates below stand. No idea was added and neither freshness row is a bundle row (I-154 vet disposables 64 could only ride
+a future dental- and vet-clinic supplies call; I-157 site toilets 59 is a rental service, not a product). None shares buyers or a supplier with host kits. With the
+HS6 consumable chapters now screened, the next real gain is the bundle-1 phone calls.
 
 Unchanged in run 67: the three candidates below stand. I-377 leaf springs (67) is not a deep-dive pick (small market, offline truck-parts shops), but it
 adds one question to the truck-workshop call already written for I-353 air springs and I-351 brake linings. Neither new row shares buyers or a supplier with
