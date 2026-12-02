@@ -1,20 +1,20 @@
 # Idea shortlist
 
-Updated: run 65, 2026-12-02 06:59 UTC. Benchmark: **host starter kits, advisor score 54** (researched).
+Updated: run 66, 2026-12-02 09:59 UTC. Benchmark: **host starter kits, advisor score 54** (researched).
 Scores below are rubric quick screens, not advisor scores. **Scored on the same rubric, host kits ≈ 78**
 (learned rule 4). Three open ideas score above that level: cheese moulds and shrink bags (84), berry punnets (83) and
 beekeeping equipment (79). **All three have unverified gaps**, so under rule 15 they beat host kits "on paper" only, until a
 phone check confirms the gap. No idea with a checked gap clears ~78. Crates, excavator bucket teeth and print-finishing consumables tie at 78.
-The top 10 is unchanged from run 64.
+The top 10 is unchanged from run 65.
 
-Run 65 ended the zero-idea streak with **one new idea from a new kind of source**: a UN Comtrade screen of Albania's HS4 import headings
-(2023 vs 2024, public preview API, one curl loop) for fast-growing headings with no row in `ideas.jsonl`. It gave **I-376 refractory fireclay
-bricks and mortar for oven and fireplace builders (63, shortlisted)**: refractory-brick imports +80% and refractory mortars +122%, 3,800 bread bakeries,
-no firebrick seller found (Megateksa sells only the DW Fire adhesive). It is a side line, not a deep-dive pick. Still **low yield** by the ~78 bar.
-The two freshness checks used retail words (rule 84): Megateksa now answers "tree protector" with spiral and PVC trunk guards (169-590 ALL), so
-I-147 tree shelters fell 67 -> 59; I-156 valve coffee bags is unchanged at 65 (no coffee bag under any retail word).
+Run 66 added **no idea: low yield (verification)**. A second UN Comtrade HS4 screen (rule 85; 2023 vs 2024, the only full years in the
+preview API, which has no 2025 annual or Albanian monthly data yet) left 27 fast-growing headings (USD 1-40M, +35% or more) not screened before; two were
+installed fleets (tractors 8701, special vehicles 8705; evidence only) and the rest were industrial, utility, one-off, Temu-type or locally made except HS 8484 gaskets and mechanical seals (+52%, USD 1.26M -> 1.91M). Mechanical pump seals were dropped after
+three competition searches: no buyer count for pump-repair workshops (rule 51), brand channels (Grundfos and Wilo Albania sites, rule 25), 0% duty
+from any origin with cheap Chinese seals (rule 45), and Tirana plans to remove apartment water tanks. An HS6 follow-up loop hit the preview API's
+quota (403 "Quota Exceeded"), so the HS4 list from this source is mined out (rule 86). The two freshness checks (I-148, I-151) changed no score.
 
-Run 64 (previous run) added no idea; low yield (verification); I-146 65 -> 57 on the retail word "pipette bottle".
+Run 65 (previous run): 1 new idea (I-376 refractory bricks, 63) from the first Comtrade screen.
 
 ## Top open ideas
 
@@ -35,24 +35,25 @@ Just below the top 10, all other open ideas by score (shortlisted at 50+, `new` 
 
 ## New this run
 
-- **I-376 refractory fireclay bricks, tiles and mortar for oven and fireplace builders (63, shortlisted):** Turkey/EU, 2% MFN (6902.20, 3816),
-  0% with origin proof; Aydinlar Refrakter named in a search (duty 13, rule 63, no oven-grade maker page read). Gap scarce (unverified): Megateksa has no
-  firebricks (only DW Fire adhesive 2,400 ALL and finished pizza ovens); no seller in Albanian, English or Merrjep searches; D&B lists 9 Albanian
-  "clay product and refractory" firms (unverified, rule 80: minus 4). Demand: Comtrade 6902 USD 1.16M -> 2.08M and 3816 USD 0.76M -> 1.70M (2023-24),
-  Shqiptarja's 3,800 bread bakeries; but most refractory imports are probably industrial (rule 17) and ovens are relined rarely (buyers 5).
-  Side line to I-281 stove glass and liners and the bakery bundle (I-293, I-072).
-- Dropped from the same Comtrade screen without a row: prefabricated buildings 9406 (x3.9, one-off, local container converters), organic fertilisers 3101
-  (x2.1, fertiliser registration), earthmoving machines 8429 (rules 41 and 61), HV switchgear and insulators 8535/8546 (utility tenders).
+- None. Dropped from the run-66 Comtrade screen without a row (one line each, rules 17, 41, 42, 1, 22, 24, 45, 51):
+  mechanical pump seals and gaskets 8484 (+52%; three searches found no Albanian seller, but no pump-repair count, Grundfos/Wilo brand channels,
+  0% any origin, cheap AliExpress seals, Tirana removing building water tanks); pesticides 3808 and phosphatic fertilisers 3103 (registration);
+  printed matter 4911; concrete articles 6810 and building bricks 6904 (local makers); technical ceramics 6909 and cast glass 7003 (industrial);
+  imitation jewellery 7117 and watches 9101/9102 (Temu, B2C); gas cylinders 7311 (bottlers import, pressure rules); copper fittings 7412 and hand
+  tools 8205 (Megateksa, rule 50); aluminium conductor 7614, switchgear 8537 and ICs 8542 (utility, industrial); engines 8407, pile drivers 8430,
+  woodworking machines 8465, industrial ovens 8514, measuring instruments 9031, massage and therapy apparatus 9019, drones 8806 and consoles 9504
+  (one-off equipment or B2C).
 
 ## Changed this run
 
-- **I-147 tree shelters and trunk guards (67 -> 59; freshness, rule 84):** Megateksa q=tree+protector lists "Spiral net for tree trunk protection, Videx"
-  at 590 ALL and two PVC trunk guards at 169-179 ALL (https://www.megateksa.com/en/spiral-net-for-tree-trunk-protection-videx-h60-x-w10-cm); the run-12
-  trade words "tree guard" had missed them. Rule 14 makes the gap "available" (14 -> 6). Still shortlisted.
-- **I-156 valve coffee bags (65, unchanged; freshness, rules 82 and 84):** no roaster count logged; Megateksa coffee bag(s), qese kafe, stand-up pouch,
-  doypack, kraft bag and zip bag show no coffee bag, and "valve bag" gives only household vacuum storage bags (155-319 ALL). Phone check pending.
-- Evidence only, no score change: Comtrade stone-working machine imports (8464) x2.7 added to I-138; motorcycle imports (8711) +73% added to I-339 and
-  I-352; the Shqiptarja count of 3,800 bread bakeries (already in I-293) copied into I-072 and I-240 under rule 57.
+- **I-148 wine filter sheets (70, unchanged; freshness, rules 82 and 84):** Megateksa still lists only retail filter cartons V8/V18/V24 (120-139 ALL);
+  filter+sheets, filter+pad, filtra+vere, karton+filtri and filter+press show no pro sheets or plate filters; an Albanian search found no winery-supply dealer.
+  No winery count logged in `strategy.md`. Phone check pending.
+- **I-151 call-centre mesh chairs (74, unchanged; freshness):** Megateksa's mesh range now runs from 3,999 ALL (basic mesh task chair) to 29,999 ALL
+  (ergonomic with footrest); an Albanian search found again only Dromeas, Shpresa.al and tender specs. Gap stays "available"; the low retail floor means
+  the pitch must be durability and spare parts.
+- Evidence only, no score change (rule 85): Comtrade tractor imports 8701 +35% (USD 17.1M -> 23.1M) added to I-338; special-purpose vehicles 8705
+  (cranes, concrete-mixer and pump trucks) +47% (USD 12.8M -> 18.8M) added to I-214.
 - Rule-83 grep: no shortlisted row has Temu-proof 2 or less.
 - Rows still capped at 45 for a missing count: I-267 groomers, I-186 key-cutting shops, I-180 in-room safes, I-302 laser cutters, I-307 stamp makers,
   I-124 letterboxes, I-172 laundries.
@@ -86,6 +87,10 @@ Each script takes one evening of calls. Write the answers into the rows' `local_
    - To Algrafika: "Do you sell lamination film and cutting sticks?" (rule 35: read its menu first). Then ask Lithotech (Greece) whether it serves Albanian print houses.
 
 ## Best candidates for the next deep-research batch
+
+Unchanged in run 66: the three candidates below stand. Neither freshness row moved (I-148 wine filter sheets 70 is an add-on to the olive-mill and winery
+packaging call; I-151 chairs 74 needs the mid-size call-centre call), and no new idea was added. None shares buyers or a supplier with host kits, though
+I-148's vintage season (Sept-Dec) falls in the host kits' quiet months. The next real gain is still the bundle-1 phone calls.
 
 Unchanged in run 65: the three candidates below stand. I-376 refractory bricks (63) is not a deep-dive pick (rare relines, industrial buyers import
 themselves); it can ride the I-281 stove-shop call and the bakery call (ask: who built your wood oven, where did the bricks come from?). It shares no buyers or
