@@ -164,6 +164,7 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
    MuscleTech's Toronto office and won Peru with USD 5,000, then sold from a gym bag, door to door to gyms, with his flat as the warehouse
    (S-187). It suggests a direct, in-person approach to the brand and selling through the trade (vets, pet shops) first; still no pet-tech
    dealer account.
+   Run 33: see gap 70 and L-055 (S-215: a non-exclusive one-year reseller agreement lapsed without notice and the brand went direct).
 10. **Confirm low-confidence lessons**: L-007 (run 13: n=3 but still no seller's own numbers; S-086 is market comment),
     L-015 (conflicting), L-024, L-039, L-041 (run 13: one Turkish-supplier and one copycat search gave only listings and
     US forum anecdotes).
@@ -286,6 +287,9 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     Ecuador/Colombia linen closures, 'lost biggest hotel client'); two counterparty-failure stories sit inside recovery stories (S-205
     marketplaces went bankrupt, S-206 IKEA left), both with stated causes, so they count toward failure lessons (rule 64(h)). Mixed
     stories are 62% of 212. Known limit; rule 66 changes the failure wording to counterparty and channel failures.
+    Run 33: 56 S / 26 F / 136 M (218). One outright failure (S-215, an importer losing its main supplier's product) and one counterparty
+    loss inside a mixed story (S-216), both from English news found by counterparty-worded searches; the Polish, Serbian and Spanish
+    counterparty searches gave only legal guides. Mixed stories are 62% of 218.
 21. **Local towel maker as a fallback supplier** (new, run 7): Florjan-V (Viktor Marku) held about a quarter of
     Albania's towel market in 2006 (S-049, USAID). Does it or another Albanian/Kosovar towel maker still produce, at
     what price and minimum? A local maker could cover emergencies (L-003) and avoid the EUR.1 question for towels
@@ -574,7 +578,21 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     lost over EUR 30,000 when two marketplaces went bankrupt. In Albania the equivalent risks are a courier holding COD cash or a manager
     who closes with an unpaid balance. Has any Albanian courier or marketplace delayed or lost sellers' COD money (gap 37)? User's call
     to couriers and other sellers; at most 1 search per run on an Albanian courier payout dispute.
+    Run 33: partly answered from outside the region: when Jane.com (US) collapsed it owed 1,300+ sellers $10.1 million; one seller with
+    90% of her sales there was owed about $152,000, and the warning sign was payouts slowing from several a week to one, with excuses (S-216,
+    verified). Rule for the plan: stop delivering on credit to any buyer or channel whose payments slow (L-053 note, L-043). Albanian courier
+    side still open (gap 37); no more foreign marketplace-collapse searches.
 69. **What does Albania's building-consent rule look like for short-term flats?** (new, run 32; S-211, L-050, L-035): Croatia's new law
     needs two-thirds of a building's owners to consent and bars firms from opening apartments in buildings, which pushed hosts to sell or
     go long-term. Does the Albanian draft tourism law (gap 52) or any Tirana/Durrës building rule add consent or registration steps that
     could shrink the single-flat segment? Data question: 1 search per run on the draft law's status, then the user's accountant.
+    Run 33 (1 search): the July 2026 draft amending Law 93/2015 'Për turizmin' (opposition initiative, PDF on shqiptarja.com) aims to bring
+    apartments, rooms and villas into the law, with registration and tougher fines; a deputy minister was quoted on about 3,000 uncertified
+    Airbnb flats. No co-owner consent rule was found in it; the co-ownership law (Law 55/2025) lets the co-owners' assembly approve commercial
+    use of shared spaces only (Durrës municipality notice). Seen in search results and document titles only; not a story. Now the user's
+    accountant's or lawyer's call; no more searches unless the law passes.
+70. **What are the Turkish maker's and Petkit's terms on length, notice, exclusivity and direct sales in Albania?** (new, run 33; S-215,
+    L-055 low): a Brooklyn importer lost its main product in weeks when a one-year non-exclusive reseller agreement lapsed and the brand
+    went direct. Ask Petkit's dealer team and the chosen Turkish maker for written terms before the first order (user's call, no searches).
+    Confirm L-055 with a second story: a small Balkan or Central/Eastern European dealer or distributor that lost a brand's dealership
+    (at most 1 search per run, worded 'izgubili zastupstvo' / 'stracili dystrybucję' / 'lost the distribution rights').
