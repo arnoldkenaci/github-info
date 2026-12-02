@@ -290,6 +290,9 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     Run 33: 56 S / 26 F / 136 M (218). One outright failure (S-215, an importer losing its main supplier's product) and one counterparty
     loss inside a mixed story (S-216), both from English news found by counterparty-worded searches; the Polish, Serbian and Spanish
     counterparty searches gave only legal guides. Mixed stories are 62% of 218.
+    Run 34: 57 S / 29 F / 137 M (223). Three outright failures, all verified and all about losing a supplier or brand (S-220 Australian
+    distributor, S-221 Delta Sport, S-222 UK online homeware importer), found by an English 'lost distribution' query, a Serbian 'izgubili
+    zastupstvo' query and an English 'supplier stopped supplying' query. Still no Albanian or Kosovo failure since run 27.
 21. **Local towel maker as a fallback supplier** (new, run 7): Florjan-V (Viktor Marku) held about a quarter of
     Albania's towel market in 2006 (S-049, USAID). Does it or another Albanian/Kosovar towel maker still produce, at
     what price and minimum? A local maker could cover emergencies (L-003) and avoid the EUR.1 question for towels
@@ -596,3 +599,16 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     went direct. Ask Petkit's dealer team and the chosen Turkish maker for written terms before the first order (user's call, no searches).
     Confirm L-055 with a second story: a small Balkan or Central/Eastern European dealer or distributor that lost a brand's dealership
     (at most 1 search per run, worded 'izgubili zastupstvo' / 'stracili dystrybucję' / 'lost the distribution rights').
+    **Partly answered in run 34:** L-055 is now high (S-215, S-220, S-221, S-222, all verified). Warning signs before the cut: sporadic
+    supply, patchy communication, the brand announcing direct sales (S-220). No small Balkan dealer case yet (S-221 is a large group). The
+    written terms themselves remain the user's call; no more searches on brand-loss stories unless a small Balkan or Albanian case is named.
+71. **Where are the next relevance-4 seller stories?** (new, run 34; low yield): biznis.rs and Kurir Biznis gave no relevance-4 seller in
+    9 searches (results were 'Firme u fokusu' profiles of unrelated trades, sector data and advertorials). Seams that gave relevance-4 sellers
+    before (Monitor, REL, Euronews, Infomercado, biznis.rs) all look worked out. Candidates to test once each: trade-fair exhibitor reports
+    from 2025-2026 (Belgrade/Podgorica/Tirana HORECA fairs; rule 21 found two sellers in run 5; a Podgorica fair piece on ENTEXT, a
+    Montenegrin fit-out supplier and exclusive Hespo mattress distributor, was found but had no date, so it was not logged), Bosnian and
+    Macedonian business portals (capital.ba, poslovni.ba, faktor.ba; not used yet), and Albanian chamber or association newsletters naming
+    member suppliers. Also data for the plan, not a story: Kurir Biznis (16 Aug 2026) says Zlatibor/Kopaonik aparthotel units are run in
+    rental pools where a management company handles check-in, linen washing and payment for 20-40% commission
+    (https://biznis.kurir.rs/nekretnine/10076046/aparthoteli-na-zlatiboru-i-kopaoniku-trendovi-i-cene): in such buildings the operator, not the
+    flat owner, buys linen (L-035, L-017). Ask whether Albanian aparthotels (Golem, Durrës) work the same way (user's call).
