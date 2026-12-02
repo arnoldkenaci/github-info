@@ -296,6 +296,7 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     Run 35: 58 S / 29 F / 140 M (227). No outright failure; three of four new stories are mixed with a failure inside that has a stated
     cause (S-224 permits on a first container, S-226 minimum-order stock that never sold, S-227 late-paying buyers). Unpaid-invoice and
     unsold-stock searches in Serbian and Turkish gave 0. Failures now come mainly from founders' 'my mistakes' interviews (rule 69(a)).
+    Run 36: 58 S / 30 F / 142 M (230). One outright failure (S-228, Valbonë demolitions, buyer-side market evidence) and two mixed stories with stated-cause losses (S-229 unpaid invoices, S-230 held containers). Seller-side outright failures remain rare; the HWMIIA credit query named unpaid distributors but only on pages that no longer load.
 21. **Local towel maker as a fallback supplier** (new, run 7): Florjan-V (Viktor Marku) held about a quarter of
     Albania's towel market in 2006 (S-049, USAID). Does it or another Albanian/Kosovar towel maker still produce, at
     what price and minimum? A local maker could cover emergencies (L-003) and avoid the EUR.1 question for towels
@@ -335,6 +336,7 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     Run 15: Faktoje (28 Oct 2026) reports the 2027 fiscal package proposal lowers the VAT registration threshold to
     5 million lek and raises standard VAT from 20% to 21% (basic foods to 6%). Confirm the final law and the dates with
     the accountant before pricing kits.
+    Run 36: 2 searches for a VAT-registration failure story (English, Serbian/Croatian) gave only tax guides, forum threads and tribunal rulings, not seller stories. L-037 stays low (n=1 on VAT itself); no more VAT-failure searches (rule 70(d)); the answer is the accountant's (user's call).
 26. **Confirm L-038 with a second source outside Serbia** (new, run 9): an Albanian or Kosovar small firm hurt when a donor
     programme or grant ended (USAID cuts in 2025 hit many Balkan projects). One Prishtina Insight or Monitor search.
 27. **Do Kosovo/Albanian Instagram sellers formalise, and does it change trust or deposits?** (new, run 9; from S-061,
@@ -521,6 +523,7 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     paketaemaleve.gov.al. New angle: informal rooms are also common in heritage towns: Gjirokastër's tax office said in Nov 2023 that most
     rooms inside old houses had no registration and announced field checks (S-176, L-052 now medium but weak). Ask on every guesthouse call
     whether the business has a NIPT and issues fiscal invoices.
+    Run 36: S-228 (Euronews, Sept 2025): IKMT demolished 20 structures in Valbonë National Park, mainly guesthouses and service buildings. Tirana Times (July 2025) shows the Theth buildings had been promised legalisation and forgiven fines in 2024 before demolition. 1 search on the 2026 season found no report of rebuilt or legalised guesthouses. Still the user's call on each Alps call: ask for a permit or legalisation decision on paper (L-052).
 59. **Do inland autumn-peak towns (Gjirokastër, Pogradec, Berat) restock in July-August?** (new, run 27; L-047, from S-170, S-171):
     Gjirokastër was about 80% booked for September-October 2025 and Pogradec had foreign groups into November; individual travellers now
     pick restored-house guesthouses over hotels. When do these owners buy towels and sheets, and from whom? Ask 3 Gjirokastër guesthouses in
@@ -580,6 +583,7 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     argument that each item could not be labelled (as reported in search results); Albania's 2024 market-surveillance law names the
     ISHMT as the inspectorate for consumer products (infrastruktura.gov.al). Labels are checked in both countries; no named small importer
     found. Searching stops here: the question goes to the user's accountant and customs broker (rule 65(b)).
+    Run 36: a third, non-Croatian source family: Peruvian toy importers' containers held over mismatched product descriptions and unclear permits (S-230, association claim). Still nothing Albanian; the question stays with the user's accountant and broker.
 68. **Could a buyer or channel fail while holding the kit seller's money?** (new, run 32; S-205, L-053, L-043): a Lithuanian linen brand
     lost over EUR 30,000 when two marketplaces went bankrupt. In Albania the equivalent risks are a courier holding COD cash or a manager
     who closes with an unpaid balance. Has any Albanian courier or marketplace delayed or lost sellers' COD money (gap 37)? User's call
@@ -621,7 +625,12 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     or business-paper founder interviews (S-224 Gestión, S-225 Vanguardia), both reached by one query each. Partly answered: the remaining
     seams are founder-mistake interviews from other small markets, not Balkan host-trade sellers, who seem to have been found already.
     Next: rule 69; stop testing new Balkan portals.
+    Run 36: How We Made It In Africa gave 0 from 3 (old-style URLs now redirect to a 'page not found'; only /p/ slugs load, and most hits are Sub-Saharan makers); Vanguardia and Gestión gave only logged or unrelated pages. Both relevance-4-5 finds came from lesson-confirmation searches worded around an event or failure (a demolition, unpaid invoices), so rule 70 moves most searches there.
 72. **Will the Turkish maker's minimum order force a first batch bigger than the half-size order?** (new, run 35; S-226, L-002): a Kenyan
     retailer bought to one brand's wholesale minimum for the price and still held the stock two years later. Ask the chosen Turkish maker
     and a second one for the price at a small first quantity (for example 20-30 sets, our suggestion) and at their minimum, and compare the
     extra cost per set with the cash at risk (user's call, no searches).
+73. **How can the user check whether a manager or guesthouse buyer has left debts under an earlier firm?** (new, run 36; S-229, L-029): a Croatian
+    supplier's worst debtors closed their firm and reopened under another name in another town. Find out what Albania's business register
+    (QKB/e-Albania) shows about a NIPT's owners and earlier firms, and whether the accountant can check a buyer's tax arrears before credit
+    terms are offered (user's call with the accountant, no searches).
