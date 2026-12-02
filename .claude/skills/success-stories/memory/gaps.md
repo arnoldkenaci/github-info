@@ -293,6 +293,9 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     Run 34: 57 S / 29 F / 137 M (223). Three outright failures, all verified and all about losing a supplier or brand (S-220 Australian
     distributor, S-221 Delta Sport, S-222 UK online homeware importer), found by an English 'lost distribution' query, a Serbian 'izgubili
     zastupstvo' query and an English 'supplier stopped supplying' query. Still no Albanian or Kosovo failure since run 27.
+    Run 35: 58 S / 29 F / 140 M (227). No outright failure; three of four new stories are mixed with a failure inside that has a stated
+    cause (S-224 permits on a first container, S-226 minimum-order stock that never sold, S-227 late-paying buyers). Unpaid-invoice and
+    unsold-stock searches in Serbian and Turkish gave 0. Failures now come mainly from founders' 'my mistakes' interviews (rule 69(a)).
 21. **Local towel maker as a fallback supplier** (new, run 7): Florjan-V (Viktor Marku) held about a quarter of
     Albania's towel market in 2006 (S-049, USAID). Does it or another Albanian/Kosovar towel maker still produce, at
     what price and minimum? A local maker could cover emergencies (L-003) and avoid the EUR.1 question for towels
@@ -612,3 +615,13 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     rental pools where a management company handles check-in, linen washing and payment for 20-40% commission
     (https://biznis.kurir.rs/nekretnine/10076046/aparthoteli-na-zlatiboru-i-kopaoniku-trendovi-i-cene): in such buildings the operator, not the
     flat owner, buys linen (L-035, L-017). Ask whether Albanian aparthotels (Golem, Durrës) work the same way (user's call).
+    Run 35 (tested): fair reports gave nothing new (the Feb 2026 Belgrade HORECA piece is the one S-034 and S-035 came from; the Podgorica
+    ENTEXT write-up has no date; no Tirana report); Bosnian portals (2 searches), Macedonian, Moldovan, Turkish (3), Moroccan/Tunisian and an
+    Albanian chamber search gave 0. What worked: How We Made It In Africa (founders naming mistakes, S-226, S-227) and Latin American regional
+    or business-paper founder interviews (S-224 Gestión, S-225 Vanguardia), both reached by one query each. Partly answered: the remaining
+    seams are founder-mistake interviews from other small markets, not Balkan host-trade sellers, who seem to have been found already.
+    Next: rule 69; stop testing new Balkan portals.
+72. **Will the Turkish maker's minimum order force a first batch bigger than the half-size order?** (new, run 35; S-226, L-002): a Kenyan
+    retailer bought to one brand's wholesale minimum for the price and still held the stock two years later. Ask the chosen Turkish maker
+    and a second one for the price at a small first quantity (for example 20-30 sets, our suggestion) and at their minimum, and compare the
+    extra cost per set with the cash at risk (user's call, no searches).
