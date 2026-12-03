@@ -633,6 +633,9 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     Next: rule 69; stop testing new Balkan portals.
     Run 36: How We Made It In Africa gave 0 from 3 (old-style URLs now redirect to a 'page not found'; only /p/ slugs load, and most hits are Sub-Saharan makers); Vanguardia and Gestión gave only logged or unrelated pages. Both relevance-4-5 finds came from lesson-confirmation searches worded around an event or failure (a demolition, unpaid invoices), so rule 70 moves most searches there.
     Run 38 (low yield): 15 searches gave one relevance-4 seller (S-236), again from the Dnevnik.hr 2009-2011 crisis archive, the only seam that has given a Balkan seller in three runs (S-229, S-231, S-236). Unpaid-supplier event searches in Slovenian, Romanian, Albanian, Montenegrin, Portuguese and English gave 0. Next: rule 72 (Dnevnik harvest through each fetched page's related links, Croatian regional dailies for small suppliers to apartment owners, and a success quota).
+    Run 39: none found. Dnevnik's old pages no longer list related articles (harvest impossible); Croatian regional dailies, Albanian, Serbian,
+    Montenegrin and Turkish host-supply success searches gave 0; only a relevance-2 factory (S-237), a relevance-3 maker (S-238) and a Romanian
+    rental page (S-239). Treat this gap as answered as far as searches go: the next relevance-4 stories will come from the user's own calls (gap 76).
 72. **Will the Turkish maker's minimum order force a first batch bigger than the half-size order?** (new, run 35; S-226, L-002): a Kenyan
     retailer bought to one brand's wholesale minimum for the price and still held the stock two years later. Ask the chosen Turkish maker
     and a second one for the price at a small first quantity (for example 20-30 sets, our suggestion) and at their minimum, and compare the
@@ -649,3 +652,9 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     exclusive supply or volume discounts in return; the plan's line is one delivery's balance at most and no exclusivity (user's call, no searches).
     Run 38: no story names Albanian managers' supplier terms; searches cannot answer this (the English 'switched to payment upfront' query gave only invoice-finance and collection-agency pages). It stays the first question on the user's calls.
 75. **What does it cost and how long does it take to collect a small unpaid invoice in Albania?** (new, run 38; S-236, L-029): a Croatian two-person firm found lawyers' and notaries' costs higher than debts of 2,000-20,000 kn, and buyers knew it. Ask the accountant or a lawyer what an Albanian payment order or bailiff (përmbarim) route costs for a debt of one kit delivery (for example 300-1,000 euros, our assumption) and how long it takes; if it costs more than the debt, the plan's 'no second delivery while a balance is open' line is the only protection (user's call, no searches).
+76. **Pause search rounds until the primary research is done?** (new, run 39; rules 72(f), 73): six of the last eight runs were thin or low yield
+    and runs 38-39 gave 1 and 0 stories at relevance 4-5. The open questions that would change the plan most are calls only the user can make:
+    who owns linen in Tirana and Durrës flats (gap 12), managers' payment terms and exclusivity (gap 74), the cost of collecting a small unpaid
+    invoice (gap 75), buyer vetting (gap 73) and the gaps 29, 39, 40, 44 questions to suppliers and the accountant. Proposal: pause scheduled
+    success-stories rounds (or cut them to one short round a month, about 8 searches, rule 73(b)) and restart full rounds when the user brings
+    back answers or named leads (user's call).
