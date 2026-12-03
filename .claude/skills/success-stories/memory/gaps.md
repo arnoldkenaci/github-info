@@ -150,6 +150,7 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
    malls took 50% of the high street) and a Myslym Shyri shop (S-078). Still no winner.
    Run 13: the chain side, not a winner: JYSK Albania says its dearest tier sells best and informal markets hurt it most
    (S-084, L-042). Still no small textile seller that beat a chain or Temu.
+   Run 38: one more English search for a named Albanian or Kosovo shop owner who closed because of Temu gave 0 (Prishtina Insight's supermarket piece = S-054/S-055 again, Kosovo closure counts with no names). Stop Temu searches; the question is now the user's own check of Temu prices for towels and lockboxes against the kit.
 8. **Albania/Kosovo first B2B customers**: L-010 is high, but no Albanian B2B seller to hosts, hotels or offices yet.
    Run 5: nearest is S-034 (Macedonian hotel-textile maker selling direct to Balkan coastal hotels; L-027, L-030).
    Run 6: **first Albanian B2B seller**: S-046 (Gjergji H. Tekstil, since 1994, sells to hotels and Airbnb apartments;
@@ -298,6 +299,7 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     unsold-stock searches in Serbian and Turkish gave 0. Failures now come mainly from founders' 'my mistakes' interviews (rule 69(a)).
     Run 36: 58 S / 30 F / 142 M (230). One outright failure (S-228, Valbonë demolitions, buyer-side market evidence) and two mixed stories with stated-cause losses (S-229 unpaid invoices, S-230 held containers). Seller-side outright failures remain rare; the HWMIIA credit query named unpaid distributors but only on pages that no longer load.
     Run 37: 58 S / 32 F / 145 M (235). Two outright failures (S-232, a Valbonë couple's demolished guesthouse structures, buyer-side; S-234, a Lesvos agency ruined by Thomas Cook's collapse, a service seller) and three mixed (S-231 unpaid joiner, S-233 Croatian hosts quitting, S-235 Greek hotel foreclosures). Failures now outnumber successes' growth (0 new successes in runs 36-37), so success-hunting is not needed; the skew to watch is buyer and market evidence over sellers (rule 71(a)).
+    Run 38: 58 S / 32 F / 146 M (236). One new mixed seller story (S-236, Croatian firm with about 30 debtors); no success for the third run running (runs 36-38: 0 S / 3 F / 6 M). Successes are not short overall (58 vs 32), but the playbook's recent lessons are all about losses; rule 72(c) adds a success quota for run 39.
 21. **Local towel maker as a fallback supplier** (new, run 7): Florjan-V (Viktor Marku) held about a quarter of
     Albania's towel market in 2006 (S-049, USAID). Does it or another Albanian/Kosovar towel maker still produce, at
     what price and minimum? A local maker could cover emergencies (L-003) and avoid the EUR.1 question for towels
@@ -595,6 +597,7 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     verified). Rule for the plan: stop delivering on credit to any buyer or channel whose payments slow (L-053 note, L-043). Albanian courier
     side still open (gap 37); no more foreign marketplace-collapse searches.
     Run 37: the same pattern on the buyer side of tourism: Thomas Cook paid Greek partners 90 days after each guest left, so a Lesvos agency with exclusivity lost 82,000 euros and 87% of arrivals when it collapsed (S-234), and Greek island hotels, mostly under 30 rooms, saw 293 foreclosures in 2024 in a record year (S-235). Small hotel buyers can fail with a supplier's balance open. Rule for the plan: no more than one delivery's balance outstanding per account (plan item 4).
+    Run 38: two more collapse searches (a regional tour-operator query and FTI Touristik 2024) gave federation and press totals only: FTI owed about 1.8 million euros to some 300 Greek hotels for 2023 bookings (Proto Thema, June 2024), and a Malta report says some hotels were left with thousands of euros in dues; no small creditor named. Answered as far as searches go: no more tour-operator collapse searches (rule 72).
 69. **What does Albania's building-consent rule look like for short-term flats?** (new, run 32; S-211, L-050, L-035): Croatia's new law
     needs two-thirds of a building's owners to consent and bars firms from opening apartments in buildings, which pushed hosts to sell or
     go long-term. Does the Albanian draft tourism law (gap 52) or any Tirana/Durrës building rule add consent or registration steps that
@@ -629,6 +632,7 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     seams are founder-mistake interviews from other small markets, not Balkan host-trade sellers, who seem to have been found already.
     Next: rule 69; stop testing new Balkan portals.
     Run 36: How We Made It In Africa gave 0 from 3 (old-style URLs now redirect to a 'page not found'; only /p/ slugs load, and most hits are Sub-Saharan makers); Vanguardia and Gestión gave only logged or unrelated pages. Both relevance-4-5 finds came from lesson-confirmation searches worded around an event or failure (a demolition, unpaid invoices), so rule 70 moves most searches there.
+    Run 38 (low yield): 15 searches gave one relevance-4 seller (S-236), again from the Dnevnik.hr 2009-2011 crisis archive, the only seam that has given a Balkan seller in three runs (S-229, S-231, S-236). Unpaid-supplier event searches in Slovenian, Romanian, Albanian, Montenegrin, Portuguese and English gave 0. Next: rule 72 (Dnevnik harvest through each fetched page's related links, Croatian regional dailies for small suppliers to apartment owners, and a success quota).
 72. **Will the Turkish maker's minimum order force a first batch bigger than the half-size order?** (new, run 35; S-226, L-002): a Kenyan
     retailer bought to one brand's wholesale minimum for the price and still held the stock two years later. Ask the chosen Turkish maker
     and a second one for the price at a small first quantity (for example 20-30 sets, our suggestion) and at their minimum, and compare the
@@ -638,7 +642,10 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     (QKB/e-Albania) shows about a NIPT's owners and earlier firms, and whether the accountant can check a buyer's tax arrears before credit
     terms are offered (user's call with the accountant, no searches).
     Run 37: a second Croatian case (S-231, a joiner owed about 120,000 kn) says some debtors stopped answering and some had already closed their firms; he now takes payment before starting work. Same check applies.
+    Run 38: a third Croatian case (S-236, 2009) shows the debtors' bet: debts of a few thousand kuna are not worth suing, so they go unpaid; about 20 of some 30 paid only after being named on the seller's website. Vetting before terms is cheaper than collecting after (gap 75).
 74. **What payment terms do Tirana and Durrës managers expect from a linen supplier, and do any ask for exclusivity?** (new, run 37; S-234, S-231,
     L-029, L-053): a Greek agency had pledged exclusivity to one big buyer that paid 90 days after service, and the buyer's collapse took 87% of the business. On the
     first calls, ask each manager how they pay their current linen or cleaning supplier (cash at delivery, 30 days, longer) and whether they expect
     exclusive supply or volume discounts in return; the plan's line is one delivery's balance at most and no exclusivity (user's call, no searches).
+    Run 38: no story names Albanian managers' supplier terms; searches cannot answer this (the English 'switched to payment upfront' query gave only invoice-finance and collection-agency pages). It stays the first question on the user's calls.
+75. **What does it cost and how long does it take to collect a small unpaid invoice in Albania?** (new, run 38; S-236, L-029): a Croatian two-person firm found lawyers' and notaries' costs higher than debts of 2,000-20,000 kn, and buyers knew it. Ask the accountant or a lawyer what an Albanian payment order or bailiff (përmbarim) route costs for a debt of one kit delivery (for example 300-1,000 euros, our assumption) and how long it takes; if it costs more than the debt, the plan's 'no second delivery while a balance is open' line is the only protection (user's call, no searches).
