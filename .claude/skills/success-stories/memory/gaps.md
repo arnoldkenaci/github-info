@@ -297,6 +297,7 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     cause (S-224 permits on a first container, S-226 minimum-order stock that never sold, S-227 late-paying buyers). Unpaid-invoice and
     unsold-stock searches in Serbian and Turkish gave 0. Failures now come mainly from founders' 'my mistakes' interviews (rule 69(a)).
     Run 36: 58 S / 30 F / 142 M (230). One outright failure (S-228, Valbonë demolitions, buyer-side market evidence) and two mixed stories with stated-cause losses (S-229 unpaid invoices, S-230 held containers). Seller-side outright failures remain rare; the HWMIIA credit query named unpaid distributors but only on pages that no longer load.
+    Run 37: 58 S / 32 F / 145 M (235). Two outright failures (S-232, a Valbonë couple's demolished guesthouse structures, buyer-side; S-234, a Lesvos agency ruined by Thomas Cook's collapse, a service seller) and three mixed (S-231 unpaid joiner, S-233 Croatian hosts quitting, S-235 Greek hotel foreclosures). Failures now outnumber successes' growth (0 new successes in runs 36-37), so success-hunting is not needed; the skew to watch is buyer and market evidence over sellers (rule 71(a)).
 21. **Local towel maker as a fallback supplier** (new, run 7): Florjan-V (Viktor Marku) held about a quarter of
     Albania's towel market in 2006 (S-049, USAID). Does it or another Albanian/Kosovar towel maker still produce, at
     what price and minimum? A local maker could cover emergencies (L-003) and avoid the EUR.1 question for towels
@@ -490,6 +491,7 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     the tax office's 2026 tourism plan flags hotels and guesthouses as high-risk on the 6% accommodation VAT (as reported in search results,
     https://www.tatime.gov.al/shkarko.php?id=14427). The VAT open-web search found no host complaint. Still missing: a named Albanian host or
     manager who cut spending after a tax or registration change; ask managers in January (user's call).
+    Run 37: a third country, not Albania: Croatian small hosts are deregistering over flat-tax and fee rises (S-233, Baška Voda, 2026; almost 10,000 fewer private beds; a further 50 euros per bed expected). Still no Albanian or Kosovo host case; stays the user's call on the first manager and host calls.
 55. **Does REL have more Albanian small-maker and seller profiles with the online/delivery angle?** (new, run 25): REL's Tirana and
     Prishtina desks gave three makers who sell direct (S-155 Pejë shoes, S-156 Tirana shoes via Facebook/Instagram, S-153 Skopje bakery)
     and one returnee shop (S-151). Their pieces link to each other ('see also' links at the foot of each article): harvest those links
@@ -592,6 +594,7 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     90% of her sales there was owed about $152,000, and the warning sign was payouts slowing from several a week to one, with excuses (S-216,
     verified). Rule for the plan: stop delivering on credit to any buyer or channel whose payments slow (L-053 note, L-043). Albanian courier
     side still open (gap 37); no more foreign marketplace-collapse searches.
+    Run 37: the same pattern on the buyer side of tourism: Thomas Cook paid Greek partners 90 days after each guest left, so a Lesvos agency with exclusivity lost 82,000 euros and 87% of arrivals when it collapsed (S-234), and Greek island hotels, mostly under 30 rooms, saw 293 foreclosures in 2024 in a record year (S-235). Small hotel buyers can fail with a supplier's balance open. Rule for the plan: no more than one delivery's balance outstanding per account (plan item 4).
 69. **What does Albania's building-consent rule look like for short-term flats?** (new, run 32; S-211, L-050, L-035): Croatia's new law
     needs two-thirds of a building's owners to consent and bars firms from opening apartments in buildings, which pushed hosts to sell or
     go long-term. Does the Albanian draft tourism law (gap 52) or any Tirana/Durrës building rule add consent or registration steps that
@@ -634,3 +637,8 @@ Priority order. "Partly answered" gaps stay open until a lesson reaches medium c
     supplier's worst debtors closed their firm and reopened under another name in another town. Find out what Albania's business register
     (QKB/e-Albania) shows about a NIPT's owners and earlier firms, and whether the accountant can check a buyer's tax arrears before credit
     terms are offered (user's call with the accountant, no searches).
+    Run 37: a second Croatian case (S-231, a joiner owed about 120,000 kn) says some debtors stopped answering and some had already closed their firms; he now takes payment before starting work. Same check applies.
+74. **What payment terms do Tirana and Durrës managers expect from a linen supplier, and do any ask for exclusivity?** (new, run 37; S-234, S-231,
+    L-029, L-053): a Greek agency had pledged exclusivity to one big buyer that paid 90 days after service, and the buyer's collapse took 87% of the business. On the
+    first calls, ask each manager how they pay their current linen or cleaning supplier (cash at delivery, 30 days, longer) and whether they expect
+    exclusive supply or volume discounts in return; the plan's line is one delivery's balance at most and no exclusivity (user's call, no searches).
